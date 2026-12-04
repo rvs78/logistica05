@@ -1,4 +1,4 @@
-# DESIGN · «Cadena de resposta» · Repàs RA1 + RA2
+# DESIGN · «Cadena de resposta» · Repàs RA1 (unitats 1 i 2)
 
 Pla fet amb el skill `frontend-design`. El professor demana que s'assembli a les presentacions del mòdul en color i tipografia, i que funcioni a la pissarra digital i al portàtil.
 
@@ -6,8 +6,8 @@ Pla fet amb el skill `frontend-design`. El professor demana que s'assembli a les
 
 | Presentació | Fons | Tinta | Accent | Lletres |
 | --- | --- | --- | --- | --- |
-| RA1 · Emergències extraordinàries | verd sàlvia molt pàl·lid `#DEF4DE` / `#F4F9FC` | `#3B4540` | verd `#3E804C`, magenta i taronja puntuals | Inter / DM Sans |
-| RA2 · L'ajuda humanitària | crema `#F7F3EC` i blau marí `#1E2742` | `#343B50` | indi `#3F4F8F`, terracota `#D9774B` / `#A9502A` | DM Serif Display (títols) + Inter / DM Sans |
+| Unitat 1 · Emergències extraordinàries | verd sàlvia molt pàl·lid `#DEF4DE` / `#F4F9FC` | `#3B4540` | verd `#3E804C`, magenta i taronja puntuals | Inter / DM Sans |
+| Unitat 2 · L'ajuda humanitària | crema `#F7F3EC` i blau marí `#1E2742` | `#343B50` | indi `#3F4F8F`, terracota `#D9774B` / `#A9502A` | DM Serif Display (títols) + Inter / DM Sans |
 
 ## 1. Tokens
 
@@ -15,8 +15,8 @@ Pla fet amb el skill `frontend-design`. El professor demana que s'assembli a les
 | --- | --- | --- |
 | `--navy` | `#1E2742` | capçalera, panells foscos, text gran |
 | `--ink` | `#2B3142` | text |
-| `--ra1` / `--ra1-t` | `#2F6B3E` / `#E2F1E1` | RA1: cadena, pastilles, fons de nivell (AA sobre blanc) |
-| `--ra2` / `--ra2-t` | `#3F4F8F` / `#E3E6F2` | RA2 |
+| `--ra1` / `--ra1-t` | `#2F6B3E` / `#E2F1E1` | Unitat 1: cadena, pastilles, fons de nivell (AA sobre blanc) |
+| `--ra2` / `--ra2-t` | `#3F4F8F` / `#E3E6F2` | Unitat 2 |
 | `--case` / `--case-t` | `#A9502A` / `#F7E4D6` | només el nivell 4 (expedient, alertes, targeta d'evolució) |
 | `--paper` | `#F7F3EC` | targetes de fitxa i informe |
 | `--card` | `#FFFFFF` | reptes i fitxes arrossegables |
@@ -28,12 +28,12 @@ Pla fet amb el skill `frontend-design`. El professor demana que s'assembli a les
 
 ## 2. Element memorable: la cadena
 
-El tauler mostra cada RA com la **cadena logística** de la presentació de l'RA1 (quatre fletxes en xebró encadenades: Valoració → Aprovisionament → Transport → Distribució). Aquí els xebrons són els quatre nivells: Identifica → Classifica → Analitza → Actua. Es van omplint del color de la RA en acabar cada nivell; el quart és un **expedient segellat** en terracota amb un cadenat que s'obre amb una sola animació quan es desbloqueja. La numeració és real: és un recorregut en ordre.
+El tauler mostra cada unitat com la **cadena logística** de la presentació de la unitat 1 (quatre fletxes en xebró encadenades: Valoració → Aprovisionament → Transport → Distribució). Aquí els xebrons són els quatre nivells: Identifica → Classifica → Analitza → Actua. Es van omplint del color de la RA en acabar cada nivell; el quart és un **expedient segellat** en terracota amb un cadenat que s'obre amb una sola animació quan es desbloqueja. La numeració és real: és un recorregut en ordre.
 
 ```
 Pissarra / portàtil (≥ 1100 px)
 ┌ capçalera navy: Cadena de resposta · correu · punts · ratxa · accessibilitat · ? · sortir ┐
-│ RA1 · Emergències extraordinàries        │ RA2 · La gestió dels desastres              │
+│ U1 · Emergències extraordinàries         │ U2 · La gestió dels desastres               │
 │ [foto de la presentació, tint sàlvia]    │ [foto de la presentació, tint indi]          │
 │ ▶ Identifica ▶ Classifica ▶ Analitza ▶ ✉ │ ▶ Identifica ▶ Classifica ▶ Analitza ▶ ✉     │
 │ progrés · estrelles                      │ progrés · estrelles                          │

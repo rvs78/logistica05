@@ -26,7 +26,7 @@ export function buildReport(s, { RAS, LEVEL_NAMES, grade, partial }) {
   doc.setFillColor(...NAVY); doc.rect(0, 0, W, 34, 'F');
   doc.setTextColor(255, 255, 255); doc.setFont('helvetica', 'bold'); doc.setFontSize(16); doc.text(clean(`${APP_NAME} · Informe de repàs`), M, 13);
   doc.setFont('helvetica', 'normal'); doc.setFontSize(9.5);
-  doc.text(clean(`RA1 + RA2 · ${MODULE} · ${GROUP}`), M, 20); doc.text(clean(`${COURSE} · ${SCHOOL}`), M, 25);
+  doc.text(clean(`RA1 · Unitats 1 i 2 · ${MODULE} · ${GROUP}`), M, 20); doc.text(clean(`${COURSE} · ${SCHOOL}`), M, 25);
   doc.text(clean(`Data: ${new Date().toLocaleString('ca-ES')}`), M, 30);
   // nota
   doc.setFillColor(169, 80, 42); doc.roundedRect(W - M - 40, 6, 40, 22, 2, 2, 'F');
@@ -47,7 +47,7 @@ export function buildReport(s, { RAS, LEVEL_NAMES, grade, partial }) {
   y += 7.5;
   for (const r of RAS) {
     need(7); doc.setFillColor(...hex(r.tint)); doc.rect(M, y, CW, 6, 'F'); doc.setTextColor(...hex(r.color)); doc.setFont('helvetica', 'bold'); doc.setFontSize(9.5);
-    doc.text(clean(`RA${r.n} · ${r.title}`), M + 1, y + 4.2); y += 7;
+    doc.text(clean(`Unitat ${r.n} · ${r.title}`), M + 1, y + 4.2); y += 7;
     r.levels.forEach((l, i) => {
       const R = s.levels[l.id]; need(6);
       doc.setFont('helvetica', 'normal'); doc.setFontSize(9); doc.setTextColor(...INK);
@@ -64,7 +64,7 @@ export function buildReport(s, { RAS, LEVEL_NAMES, grade, partial }) {
   /* Domini per criteri d'avaluació i per tema */
   const all = RAS.flatMap(r => r.levels.flatMap(l => (s.levels[l.id]?.results || []).filter(x => x.type !== 'video').map(x => ({ ...x, ra: r.n }))));
   const byCA = {}, byTopic = {};
-  for (const x of all) { if (x.ca) byCA[x.ca] = addTally(byCA[x.ca], x); byTopic[`RA${x.ra} · ${x.topic}`] = addTally(byTopic[`RA${x.ra} · ${x.topic}`], x); }
+  for (const x of all) { if (x.ca) byCA[x.ca] = addTally(byCA[x.ca], x); byTopic[`U${x.ra} · ${x.topic}`] = addTally(byTopic[`U${x.ra} · ${x.topic}`], x); }
   h2('Domini per criteri d\'avaluació (programació 0053)');
   for (const [k, v] of Object.entries(byCA).sort()) {
     const a = accuracy(v) ?? 0; need(7);
@@ -82,7 +82,7 @@ export function buildReport(s, { RAS, LEVEL_NAMES, grade, partial }) {
   for (const r of RAS) {
     const c = r.levels[3], R = s.levels[c.id];
     const o = R?.results?.find(x => x.open)?.open;
-    need(14); text(`RA${r.n} · ${c.title}`, M, 10, { bold: true });
+    need(14); text(`Unitat ${r.n} · ${c.title}`, M, 10, { bold: true });
     if (!o) { text('No fet.', M, 9.5, { color: MUTED }); continue; }
     doc.setFont('helvetica', 'normal'); doc.setFontSize(9.5);
     const lines = doc.splitTextToSize(clean(o.text || '(buit)'), CW - 6), lh = 9.5 * 0.36 * 1.35;
@@ -99,7 +99,7 @@ export function buildReport(s, { RAS, LEVEL_NAMES, grade, partial }) {
 
   /* Errors */
   h2('Respostes a revisar');
-  const errs = RAS.flatMap(r => r.levels.flatMap((l, i) => (s.levels[l.id]?.results || []).flatMap(x => (x.detail || []).filter(d => !d.ok && !x.open).map(d => `RA${r.n} N${i + 1} · ${d.text}: ha posat «${d.given ?? '-'}», era «${d.good}»`))));
+  const errs = RAS.flatMap(r => r.levels.flatMap((l, i) => (s.levels[l.id]?.results || []).flatMap(x => (x.detail || []).filter(d => !d.ok && !x.open).map(d => `U${r.n} N${i + 1} · ${d.text}: ha posat «${d.given ?? '-'}», era «${d.good}»`))));
   if (!errs.length) text('Cap error en el millor intent de cada nivell.', M, 9.5);
   for (const e of errs.slice(0, 40)) text('- ' + e, M, 8.6, { w: CW });
   if (errs.length > 40) text(`... i ${errs.length - 40} més.`, M, 8.6, { color: MUTED });
@@ -111,6 +111,6 @@ export function buildReport(s, { RAS, LEVEL_NAMES, grade, partial }) {
   const code = (() => { let h = 0; const t = s.email + grade.final + s.points + s.active; for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) >>> 0; return h.toString(36).toUpperCase(); })();
   text(`Codi de validació: ${code} · Encerts ${s.correct} · Errors ${s.errors} · Pistes ${s.hints}`, M, 9, { color: MUTED });
   foot();
-  doc.save(`Informe_RA1-RA2_${s.name.replace(/[^A-Za-zÀ-ÿ0-9]+/g, '_')}.pdf`);
+  doc.save(`Informe_RA1_U1-U2_${s.name.replace(/[^A-Za-zÀ-ÿ0-9]+/g, '_')}.pdf`);
   return doc;
 }

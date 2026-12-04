@@ -1,5 +1,5 @@
-// «Cadena de resposta» · Repàs RA1 + RA2 · 0053 Logística sanitària en emergències (TES 1M).
-// Entrada → tauler amb dues cadenes (RA1, RA2) → nivells N1–N3 (fitxa + 6 reptes) → N4 cas pràctic → informe PDF.
+// «Cadena de resposta» · Repàs RA1 (unitats 1 i 2) · 0053 Logística sanitària en emergències (TES 1M).
+// Entrada → tauler amb dues cadenes (unitat 1, unitat 2) → nivells N1–N3 (fitxa + 6 reptes) → N4 cas pràctic → informe PDF.
 import { PASS_SHA256, EMAIL_RE, STORE, APP_NAME, MODULE, GROUP } from './config.js';
 import { $, $$, esc, rich, ic, img, dialog, toast, speak, stopSpeak, stars } from './ui.js';
 import { applyScore, accuracy, passed, starsFor, addTally, grade, formatTime, seeded } from './logic.js';
@@ -70,7 +70,7 @@ function a11yPanel() {
 function header() {
   const on = fx.sound.enabled();
   $('#hdr').innerHTML = `
-    <a class="brand" href="#" id="home" aria-label="${APP_NAME}: torna al tauler">${chainMark()}<span><b>${APP_NAME}</b><small>Repàs RA1 + RA2 · ${GROUP}</small></span></a>
+    <a class="brand" href="#" id="home" aria-label="${APP_NAME}: torna al tauler">${chainMark()}<span><b>${APP_NAME}</b><small>Repàs RA1 · Unitats 1 i 2 · ${GROUP}</small></span></a>
     ${s ? `<div class="score" aria-live="polite"><span class="who" title="${esc(s.email)}">${esc(s.name)}</span>
       <span class="pts">${ic('trophy')}<b id="pts">${s.points}</b><small>punts</small></span>
       <span class="streak" title="Encerts seguits">${ic('flame')}<b id="streak">${s.streak}</b></span></div>` : '<span></span>'}
@@ -116,7 +116,7 @@ function login() {
     <div class="lcol">
       <p class="kicker">${esc(MODULE)} · ${GROUP}</p>
       <h1>Cadena <em>de resposta</em></h1>
-      <p class="lead">Repàs de l'<b>RA1 · Les emergències extraordinàries</b> i de l'<b>RA2 · La gestió dels desastres</b>: 8 nivells, dos casos pràctics amb vídeo i un informe per lliurar a Classroom.</p>
+      <p class="lead">Repàs de l'RA1 en dues unitats: <b>Unitat 1 · Les emergències extraordinàries</b> i <b>Unitat 2 · La gestió dels desastres</b>. Té 8 nivells, dos casos pràctics amb vídeo i un informe per lliurar a Classroom.</p>
       <form id="lg" novalidate>
         <label class="field">Nom i cognoms<input name="name" autocomplete="name" required placeholder="Com sortirà a l'informe"></label>
         <label class="field">Correu de l'institut<input name="email" type="email" autocomplete="email" required placeholder="nom@isvh.cat"></label>
@@ -155,9 +155,9 @@ function intro() {
     <div class="intro">
       <video class="tut" controls playsinline preload="metadata" poster="./assets/video/portada.webp"><source src="./assets/video/portada.mp4" type="video/mp4"></video>
       <ol class="how">
-        <li>${ic('map-2')}<div><b>Dues cadenes, 8 nivells.</b> Cada RA té 4 nivells: <i>Identifica, Classifica, Analitza</i> i <i>Actua</i>. Pots començar per l'RA que vulguis.</div></li>
+        <li>${ic('map-2')}<div><b>Dues cadenes, 8 nivells.</b> Cada unitat té 4 nivells: <i>Identifica, Classifica, Analitza</i> i <i>Actua</i>. Pots començar per la unitat que vulguis.</div></li>
         <li>${ic('file-text')}<div><b>Fitxa i 6 reptes.</b> Abans de cada nivell, repassa la fitxa (amb veu i imatges de la presentació). Després, 6 reptes: arrossegar, etiquetar, ordenar, 3D…</div></li>
-        <li>${ic('lock')}<div><b>El nivell 4 és un cas pràctic.</b> S'obre quan acabes els nivells 1, 2 i 3 de la mateixa RA. Té vídeos, una targeta d'evolució i un informe escrit.</div></li>
+        <li>${ic('lock')}<div><b>El nivell 4 és un cas pràctic.</b> S'obre quan acabes els nivells 1, 2 i 3 de la mateixa unitat. Té vídeos, una targeta d'evolució i un informe escrit.</div></li>
         <li>${ic('trophy')}<div><b>Punts:</b> +10 per encert · −3 per error · −5 per pista · +15 cada 3 encerts seguits. Un nivell se supera amb el 60 %.</div></li>
         <li>${ic('report-medical')}<div><b>Informe PDF.</b> Quan acabis els dos casos, descarrega l'informe i lliura'l a Classroom.</div></li>
       </ol>
@@ -182,7 +182,7 @@ function board() {
     }).join('');
     const doneN = r.levels.filter(l => isDone(l.id)).length;
     return `<section class="ra" style="--c:${r.color};--t:${r.tint}" aria-labelledby="h-${r.id}">
-      <div class="rahead">${img(r.hero, '', 'rahero')}<div><p class="kicker">RA${r.n} · ${doneN} de 4 nivells</p><h2 id="h-${r.id}">${esc(r.title)}</h2><p>${esc(r.lead)}</p></div></div>
+      <div class="rahead">${img(r.hero, '', 'rahero')}<div><p class="kicker">Unitat ${r.n} · ${doneN} de 4 nivells</p><h2 id="h-${r.id}">${esc(r.title)}</h2><p>${esc(r.lead)}</p></div></div>
       <ol class="chain big">${lv}</ol></section>`;
   };
   const totals = RAS.flatMap(r => r.levels).filter(l => isDone(l.id)).length;
@@ -196,13 +196,13 @@ function board() {
   app.onclick = e => {
     const b = e.target.closest('[data-l]'); if (!b) return;
     const id = b.dataset.l;
-    if (!isOpen(id)) { const l = LEVEL[id]; toast(`${ic('lock')} ${l.case ? 'Acaba primer els nivells 1, 2 i 3 d\'aquesta RA.' : 'Acaba primer el nivell anterior.'}`); fx.shake(b); return; }
+    if (!isOpen(id)) { const l = LEVEL[id]; toast(`${ic('lock')} ${l.case ? 'Acaba primer els nivells 1, 2 i 3 d\'aquesta unitat.' : 'Acaba primer el nivell anterior.'}`); fx.shake(b); return; }
     go({ screen: 'level', id, step: 'brief' });
   };
   $('#dl').onclick = downloadGame; $('#ul').onclick = () => loadGame(false);
   $('#rep').onclick = () => go({ screen: 'report' });
   // segell del cas que s'acaba d'obrir
-  for (const r of RAS) { const c = r.levels[3]; if (isOpen(c.id) && !s.seen['unlock-' + c.id]) { s.seen['unlock-' + c.id] = true; save(); setTimeout(() => { fx.sound.play('unlock'); const el = $(`[data-l="${c.id}"]`)?.closest('.chev'); el?.classList.add('unseal'); toast(`${ic('lock-open')} S'ha obert el cas pràctic de l'RA${r.n}`, 'ok'); }, 700); } }
+  for (const r of RAS) { const c = r.levels[3]; if (isOpen(c.id) && !s.seen['unlock-' + c.id]) { s.seen['unlock-' + c.id] = true; save(); setTimeout(() => { fx.sound.play('unlock'); const el = $(`[data-l="${c.id}"]`)?.closest('.chev'); el?.classList.add('unseal'); toast(`${ic('lock-open')} S'ha obert el cas pràctic de la unitat ${r.n}`, 'ok'); }, 700); } }
   cleanup = () => { app.onclick = null; };
 }
 
@@ -219,7 +219,7 @@ function levelScreen(id) {
 
 function crumbs(L, ra, idx, extra = '') {
   return `<nav class="crumbs" aria-label="On ets"><button class="linkbtn" id="back">${ic('arrow-left')} Tauler</button>
-    <span class="rapill">RA${ra.n}</span><span>Nivell ${idx + 1} · ${LEVEL_NAMES[idx]}</span>${extra}</nav>`;
+    <span class="rapill">Unitat ${ra.n}</span><span>Nivell ${idx + 1} · ${LEVEL_NAMES[idx]}</span>${extra}</nav>`;
 }
 
 function audioBtn(name) { return name ? `<button class="btn ghost" id="listen" data-a="${name}">${ic('headphones')} Escolta</button><audio id="narr" preload="none" src="./assets/audio/${name}.mp3"></audio>` : ''; }
@@ -245,7 +245,7 @@ function brief(L, ra, idx) {
       <header class="lhead"><h1>${esc(L.title)}</h1><p class="goal">${ic('target-arrow')} ${esc(L.goal)}</p></header>
       <div class="bgrid">
         <div class="media">
-          ${L.capsule ? `<figure class="capsule"><video controls playsinline preload="metadata" poster="./assets/video/${L.capsule}.webp"><source src="./assets/video/${L.capsule}.mp4" type="video/mp4"><track kind="captions" srclang="ca" label="Català" src="./assets/video/${L.capsule}.vtt"></video><figcaption>Càpsula de vídeo · RA${ra.n}</figcaption></figure>` : ''}
+          ${L.capsule ? `<figure class="capsule"><video controls playsinline preload="metadata" poster="./assets/video/${L.capsule}.webp"><source src="./assets/video/${L.capsule}.mp4" type="video/mp4"><track kind="captions" srclang="ca" label="Català" src="./assets/video/${L.capsule}.vtt"></video><figcaption>Càpsula de vídeo · Unitat ${ra.n}</figcaption></figure>` : ''}
           <figure class="slide">${img(L.img, L.imgAlt)}<figcaption>${esc(L.imgAlt)}</figcaption></figure>
         </div>
         <div class="ideas">
@@ -413,7 +413,7 @@ function reportScreen() {
         <div class="grade"><b>${G.final.toFixed(1).replace('.', ',')}</b><span>${G.label}</span></div></header>
       ${partial ? `<p class="warn">${ic('alert-triangle')} Informe parcial: encara no has fet els dos casos pràctics. Els nivells no fets compten com a 0.</p>` : ''}
       <div class="rgrid">${RAS.map(r => `
-        <section class="rcard" style="--c:${r.color};--t:${r.tint}"><h2>RA${r.n} · ${esc(r.title)}</h2>
+        <section class="rcard" style="--c:${r.color};--t:${r.tint}"><h2>Unitat ${r.n} · ${esc(r.title)}</h2>
           <ol>${r.levels.map((l, i) => { const R = rec(l.id); return `<li><span>${LEVEL_NAMES[i]}${l.case ? ' · cas' : ''}</span><b>${R ? Math.round(R.acc * 100) + ' %' : '—'}</b>${R ? stars(R.stars) : ''}</li>`; }).join('')}</ol></section>`).join('')}</div>
       <p class="muted">Nota = 1 + 9 × (0,6 × mitjana dels nivells 1–3 + 0,4 × mitjana dels dos casos). Temps actiu: ${formatTime(s.active)}.</p>
       <div class="row"><button class="btn big" id="pdf">${ic('file-download')} Descarrega l'informe PDF</button></div>

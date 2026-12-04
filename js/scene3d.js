@@ -1,5 +1,5 @@
-// Escenes 3D (three.js r128 a vendor/). «escenaris»: diorama amb 4 zones per identificar el tipus d'escenari (RA1 N3).
-// «piramide»: piràmide de la protecció civil amb 3 àmbits on es deixen les fitxes (RA2 N2).
+// Escenes 3D (three.js r128 a vendor/). «escenaris»: diorama amb 4 zones per identificar el tipus d'escenari (unitat 1, N3).
+// «piramide»: piràmide de la protecció civil amb 3 àmbits on es deixen les fitxes (unitat 2, N2).
 // Si no hi ha WebGL, es mostra una alternativa 2D amb el mateix exercici.
 import { $, $$, esc, ic, img } from './ui.js';
 import { placer } from './dnd.js';

@@ -1,8 +1,8 @@
-# Especificació 001 · «Fins al nivell 4» · Repàs RA1 + RA2
+# Especificació 001 · «Fins al nivell 4» · Repàs RA1 (unitats 1 i 2)
 
 - **Estat**: v1.0 (04-12-2026) · decisions del professor incorporades
 - **Mòdul**: 0053 Logística sanitària en emergències · CFGM Emergències Sanitàries (TES) · grup TES 1M · ISVH
-- **Unitats**: RA1 · Les emergències extraordinàries (U1) · RA2 · La gestió dels desastres (U2), tal com estan organitzades a la carpeta de Drive del mòdul
+- **Unitats**: Unitat 1 · Les emergències extraordinàries · Unitat 2 · La gestió dels desastres. Totes dues pertanyen a l'RA1 (a la carpeta de Drive surten com a «RA1» i «RA2»); a la interfície es diuen «Unitat 1» i «Unitat 2»
 - **Repositori**: `rvs78/logistica05` (GitHub Pages, branca `main`, carpeta arrel)
 - **Model**: «Sentits Clínic» (`rvs78/anatomofisiologia04`, FAR 1L): estacions amb 4 nivells i un cas que es desbloqueja
 
@@ -49,7 +49,7 @@ Notació: `REQ-xx` requisit; acceptació en format **Donat / Quan / Aleshores**.
 | N4 | **Actua** · cas pràctic | analitzar / avaluar | expedient amb 3 clips de vídeo, veu, targeta d'evolució, decisions i informe escrit |
 
 - Donat un nivell N1–N3 acabat, aleshores s'obre el següent de la mateixa RA.
-- **REQ-05 (M) Desbloqueig del cas**: N4 s'obre quan N1, N2 i N3 de la mateixa RA estan acabats. Es veu tancat (sobre segellat) i diu què falta.
+- **REQ-05 (M) Desbloqueig del cas**: N4 s'obre quan N1, N2 i N3 de la mateixa unitat estan acabats. Es veu tancat (sobre segellat) i diu què falta.
 - Les dues RA són independents: es pot començar per qualsevol.
 - Un nivell es considera **superat** amb ≥ 60 % d'encert; si no, es pot repetir (es desa el millor intent).
 
@@ -59,11 +59,11 @@ Notació: `REQ-xx` requisit; acceptació en format **Donat / Quan / Aleshores**.
 **REQ-07 (M)** Tipus: test (1 resposta), vertader/fals amb justificació, classificar en columnes (arrossegar o tocar-tocar), relacionar parelles, ordenar una seqüència, etiquetar una imatge (arrossegar etiquetes a punts), completar text amb banc de paraules, escena 3D (girar i tocar zones), decisió de cas amb conseqüència, resposta oberta amb autoavaluació per llista de control.
 
 ### 2.4 Mitjans
-**REQ-08 (M)** Imatges de les presentacions del mòdul (RA1 «Emergències extraordinàries», RA2 «L'ajuda humanitària») i il·lustracions generades amb IA, marcades com a tals.
+**REQ-08 (M)** Imatges de les presentacions del mòdul (unitat 1 «Emergències extraordinàries», unitat 2 «L'ajuda humanitària») i il·lustracions generades amb IA, marcades com a tals.
 **REQ-09 (M)** Veu en català (TTS) a les fitxes dels nivells i als casos, amb subtítols.
 **REQ-10 (M)** Motion graphics: 2 càpsules (una per RA, Remotion) i portada animada (HyperFrames).
 **REQ-11 (M)** 6 clips de vídeo realistes (IA, 8 s, 720p, so ambient): 3 per cas (arribada, evolució, desenlace).
-**REQ-12 (S)** Efectes 3D: diorama d'escenaris (RA1 N3) i piràmide de la protecció civil (RA2 N2).
+**REQ-12 (S)** Efectes 3D: diorama d'escenaris (U1 N3) i piràmide de la protecció civil (U2 N2).
 
 ### 2.5 Puntuació i informe
 **REQ-13 (M)** Punts de joc: +10 encert · −3 error · −5 pista · +15 cada 3 encerts seguits (com les apps de FAR).

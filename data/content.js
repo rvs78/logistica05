@@ -3,6 +3,7 @@
 // activitat de reforç U1 (R1), model de prova U1 (M1), Simulacre de gestió de crisi (S1),
 // presentació «Unitat 2 · La gestió dels desastres» (P2), presentació «L'ajuda humanitària 2.5» (P3),
 // activitat editable RA2 i examen RA2 v2 (E2).
+// Tot el repàs és de l'RA1: unitat 1 (emergències extraordinàries) i unitat 2 (gestió dels desastres).
 // Codis de criteri: programació 0053 (curs 26-27), RA1 del decret: 1.1, 1.2, 1.6, 1.7, 1.9.
 
 export const CA = {
@@ -21,12 +22,12 @@ export const RAS = [
     color: '#2F6B3E', tint: '#E2F1E1', hero: 'slides/ra1-equip.webp',
     lead: 'Què les fa extraordinàries, com es classifiquen i com s\'analitza l\'escenari.',
     levels: [
-      /* ------------------------------------------------------------ RA1 · N1 */
+      /* ------------------------------------------------------------ U1 · N1 */
       {
         id: 'ra1-1', title: 'Què és una emergència extraordinària',
         goal: 'Distingiràs una emergència ordinària d\'una extraordinària i l\'origen d\'un desastre.',
         capsule: 'capsula-ra1', audio: 'fitxa-ra1-1',
-        img: 'slides/ra1-sala.webp', imgAlt: 'Sala de coordinació amb un mapa del món (presentació RA1)',
+        img: 'slides/ra1-sala.webp', imgAlt: 'Sala de coordinació amb un mapa del món (presentació de la unitat 1)',
         ideas: [
           ['scale', 'La frontera entre una emergència <b>ordinària</b> i una <b>extraordinària</b> és el <b>desequilibri</b> entre les necessitats sobtades de la població i els recursos locals disponibles.'],
           ['building-community', 'L\'extraordinària té <b>afectació col·lectiva</b> i exigeix mobilitzar els poders públics i plans especials.'],
@@ -78,17 +79,17 @@ export const RAS = [
             why: 'Naturals: fenòmens geològics o meteorològics. Tecnològics: accidents industrials, de transport o d\'estructures. Sociològics: allaus humanes, conflictes. Biològics: epidèmies i intoxicacions.' },
           { type: 'mc', ca: '1.7', topic: 'Origen',
             q: 'El descarrilament del tren de Santiago (2013), d\'una imatge com aquesta, és un desastre d\'origen…',
-            img: 'slides/ra1-tren.webp', imgAlt: 'Vagó de tren destrossat (presentació RA1)',
+            img: 'slides/ra1-tren.webp', imgAlt: 'Vagó de tren destrossat (presentació de la unitat 1)',
             opts: ['Tecnològic', 'Natural', 'Sociològic', 'Biològic'], a: 0,
             hint: 'Hi ha intervingut un mitjà de transport.',
             why: 'Els accidents de transport (descarrilaments, accidents aeris) són desastres tecnològics.' },
         ],
       },
-      /* ------------------------------------------------------------ RA1 · N2 */
+      /* ------------------------------------------------------------ U1 · N2 */
       {
         id: 'ra1-2', title: 'Classificar un desastre',
         goal: 'Classificaràs un desastre pel temps, pel nombre de víctimes i pels efectes.',
-        audio: 'fitxa-ra1-2', img: 'slides/ra1-cronometre.webp', imgAlt: 'Cronòmetre (presentació RA1)',
+        audio: 'fitxa-ra1-2', img: 'slides/ra1-cronometre.webp', imgAlt: 'Cronòmetre (presentació de la unitat 1)',
         ideas: [
           ['bolt', '<b>Velocitat d\'instauració</b>: sobtada (explosions, sismes) o lenta (sequeres, crisis alimentàries).'],
           ['clock', '<b>Durada</b>: curta (menys d\'1 h), mitjana (2 a 24 h) o perllongada (més de 24 h).'],
@@ -120,7 +121,7 @@ export const RAS = [
             why: 'Víctima és qualsevol persona afectada pel desastre, no només les víctimes mortals.' },
           { type: 'mc', ca: '1.7', topic: 'Calamitat pública',
             q: 'Què defineix una calamitat pública?',
-            img: 'slides/ra1-calamitat.webp', imgAlt: 'Ciutat inundada sota la pluja (presentació RA1)',
+            img: 'slides/ra1-calamitat.webp', imgAlt: 'Ciutat inundada sota la pluja (presentació de la unitat 1)',
             opts: ['El col·lapse perllongat dels serveis bàsics que genera danys acumulatius.', 'Un únic accident de trànsit greu.', 'Qualsevol emergència resolta amb recursos locals.', 'Una evacuació hospitalària programada.'],
             a: 0, hint: 'Pensa en l\'aigua potable, la llum i el clavegueram durant dies.',
             why: 'Una calamitat genera nous riscos sanitaris que agreugen el desastre inicial.' },
@@ -145,11 +146,11 @@ export const RAS = [
             hint: 'Revisa les xifres de la fitxa.' },
         ],
       },
-      /* ------------------------------------------------------------ RA1 · N3 */
+      /* ------------------------------------------------------------ U1 · N3 */
       {
         id: 'ra1-3', title: 'Analitzar l\'escenari',
         goal: 'Analitzaràs un escenari: factors, tipus, avaluació, evacuació i cadena logística.',
-        audio: 'fitxa-ra1-3', img: 'slides/ra1-campanya.webp', imgAlt: 'Hospital de campanya (presentació RA1)',
+        audio: 'fitxa-ra1-3', img: 'slides/ra1-campanya.webp', imgAlt: 'Hospital de campanya (presentació de la unitat 1)',
         ideas: [
           ['cloud-rain', '<b>Factors potenciadors</b>: climatologia, condicions geològiques, densitat de població i nivell socioeconòmic.'],
           ['map-2', '<b>Escenaris</b>: medis de transport, industrials, urbans i desastres naturals oberts. L\'espai decideix el rescat.'],
@@ -211,22 +212,22 @@ export const RAS = [
             why: 'Sense valoració no se sap què aprovisionar; el transport porta el material i la distribució el fa arribar on s\'atén.' },
           { type: 'mc', ca: '1.6', topic: 'Evacuació',
             q: 'Una riuada sobtada inunda un barri de 5.000 habitants i talla les carreteres dos dies. L\'hospital més proper és inaccessible, no hi ha electricitat i els telèfons no funcionen. Què fas?',
-            img: 'slides/ra1-riuada2.webp', imgAlt: 'Persones caminant per un carrer inundat (presentació RA1)',
+            img: 'slides/ra1-riuada2.webp', imgAlt: 'Persones caminant per un carrer inundat (presentació de la unitat 1)',
             opts: ['Escenari no evacuable: muntar un hospital de campanya i atendre sobre el terreny.', 'Escenari evacuable: traslladar tothom per carretera.', 'Esperar que baixi l\'aigua sense desplegar recursos.', 'Tancar els punts de triatge fins que torni la llum.'],
             a: 0, hint: 'Les vies estan tallades i l\'hospital no és accessible.',
             why: 'No evacuable: vies tallades i hospital inaccessible. L\'assistència es fa sobre el terreny amb un hospital de campanya.' },
         ],
       },
-      /* ------------------------------------------------------------ RA1 · N4 (cas) */
+      /* ------------------------------------------------------------ U1 · N4 (cas) */
       {
-        id: 'ra1-4', case: true, title: 'Cas pràctic · Riuada a la comarca del Riberal', code: 'EXP-RA1 · Riuada',
+        id: 'ra1-4', case: true, title: 'Cas pràctic · Riuada a la comarca del Riberal', code: 'EXP-U1 · Riuada',
         goal: 'Actuaràs com a TES al centre de coordinació avançat d\'una riuada que evoluciona.',
         audio: 'cas-ra1-0', img: 'gen/cas-ra1.webp',
         intro: 'Són les sis del matí. Després de dos dies de pluges intenses, el riu Riberal es desborda i l\'aigua envaeix carrers i baixos de tres pobles de la mateixa comarca. Dues carreteres estan tallades i hi ha persones aïllades. Continua plovent i el nivell del riu encara puja. Ets el TES de la primera unitat que arriba al centre de coordinació avançat. Analitza la situació.',
         tasks: [
           { type: 'video', clip: 'cas-ra1-a', title: 'Arribada', ca: null,
             q: 'Mira el clip d\'arribada i escolta l\'avís del centre de coordinació.' },
-          { type: 'grid', ca: '1.7', topic: 'Cas RA1 · classificació',
+          { type: 'grid', ca: '1.7', topic: 'Cas U1 · classificació',
             q: 'Rol d\'analista de l\'escenari. Classifica el succés.',
             rows: [
               ['Origen', ['Natural', 'Tecnològic', 'Sociològic', 'Biològic'], 0],
@@ -235,30 +236,30 @@ export const RAS = [
             ],
             hint: 'Fa dos dies que plou i diversos nuclis queden aïllats.',
             why: 'Inundació: origen natural. Afecta diversos nuclis i talla accessos (grans àrees aïllades). Ja supera les 24 hores: perllongada.' },
-          { type: 'mc', ca: '1.7', topic: 'Cas RA1 · classificació',
+          { type: 'mc', ca: '1.7', topic: 'Cas U1 · classificació',
             q: 'Rol de responsable de classificació: és una emergència extraordinària o un accident major?',
             opts: ['Emergència extraordinària col·lectiva i evolutiva: afecta diversos municipis, talla accessos i supera els recursos locals.', 'Accident major amb resposta ordinària ampliada: és localitzat i accessible.', 'Incidència ordinària sense risc col·lectiu.', 'Desastre tecnològic localitzat.'],
             a: 0, hint: 'Compara-ho amb el xoc múltiple a l\'autovia del simulacre.',
             why: 'Un xoc múltiple delimitat i accessible és un accident major. Aquí hi ha diversos nuclis, vies tallades, evolució i recursos insuficients: extraordinària.' },
-          { type: 'mc', ca: '1.7', topic: 'Cas RA1 · víctimes',
+          { type: 'mc', ca: '1.7', topic: 'Cas U1 · víctimes',
             q: 'Rol d\'analista de víctimes. El recompte provisional és de 180 persones afectades, 60 de les quals necessitaran hospitalització. Quina gravetat té pel nombre de víctimes?',
             opts: ['Desastre moderat', 'Desastre menor', 'Desastre major', 'No és un desastre'], a: 0,
             hint: 'Moderat: 100–500 víctimes o 50–250 hospitalitzacions.',
             why: '180 víctimes i 60 hospitalitzacions són dins de la franja del desastre moderat.' },
           { type: 'video', clip: 'cas-ra1-b', title: 'Targeta d\'evolució', alert: true, ca: null,
             q: 'La pluja s\'intensifica i una tercera carretera queda tallada. L\'aigua s\'acosta a un altre nucli i augmenten les persones aïllades. L\'hospital comarcal queda inaccessible.' },
-          { type: 'mc', ca: '1.6', topic: 'Cas RA1 · evacuació',
+          { type: 'mc', ca: '1.6', topic: 'Cas U1 · evacuació',
             q: 'Amb la nova informació, quina és la decisió correcta?',
             opts: ['L\'escenari ja no és evacuable: muntar un hospital de campanya i àrees de suport avançat en una zona alta i segura.', 'Mantenir el pla inicial i evacuar tothom per les carreteres.', 'Desplegar el triatge a la zona inundada per anar més de pressa.', 'Esperar que s\'obri una carretera abans de fer res.'],
             a: 0, hint: 'Les vies i l\'hospital de destí són les dues condicions d\'un escenari evacuable.',
             why: 'Bloqueig de vies i hospital inaccessible: no evacuable. L\'assistència es munta sobre el terreny.' },
-          { type: 'sort', ca: '1.7', topic: 'Cas RA1 · efectes',
+          { type: 'sort', ca: '1.7', topic: 'Cas U1 · efectes',
             q: 'Classifica els efectes que preveus en aquesta riuada.',
             bins: [{ id: 'd', label: 'Directe', icon: 'bandage' }, { id: 'i', label: 'Indirecte', icon: 'road-off' }, { id: 't', label: 'Tardà', icon: 'calendar-time' }],
             cards: [['Ferits per objectes arrossegats per l\'aigua', 'd'], ['Cases destruïdes', 'd'], ['Tall d\'aigua potable i de llum', 'i'], ['Ambulàncies bloquejades per les vies tallades', 'i'], ['Brots infecciosos setmanes després', 't'], ['Estrès posttraumàtic en els veïns', 't']],
             hint: 'Directe = el mateix impacte; indirecte = derivat; tardà = setmanes després.',
             why: 'Planificar també els efectes indirectes i tardans evita que la riuada esdevingui una calamitat pública.' },
-          { type: 'order', ca: '1.2', topic: 'Cas RA1 · cadena logística',
+          { type: 'order', ca: '1.2', topic: 'Cas U1 · cadena logística',
             q: 'Organitza la cadena logística de l\'hospital de campanya. Ordena les accions.',
             items: [
               ['Valoració', 'Calcular quants ferits hi ha i quin personal cal.'],
@@ -270,12 +271,12 @@ export const RAS = [
             why: 'La cadena logística assegura que els recursos arribin a la zona, es distribueixin i s\'utilitzin bé.' },
           { type: 'video', clip: 'cas-ra1-c', title: 'Hospital de campanya', ca: null,
             q: 'L\'hospital de campanya ja funciona a la zona alta.' },
-          { type: 'mc', ca: '1.6', topic: 'Cas RA1 · factors',
+          { type: 'mc', ca: '1.6', topic: 'Cas U1 · factors',
             q: 'Quin factor potenciador ha agreujat més aquest desastre?',
             opts: ['La climatologia: pluges torrencials que dificulten l\'evacuació.', 'La densitat de població d\'una gran ciutat.', 'Una falla sísmica activa.', 'Una indústria química propera.'],
             a: 0, hint: 'Què ha fet que tot empitjorés a la targeta d\'evolució?',
             why: 'La pluja que no para talla vies i dificulta el rescat: és el factor climatològic.' },
-          { type: 'open', ca: '1.7', topic: 'Cas RA1 · informe',
+          { type: 'open', ca: '1.7', topic: 'Cas U1 · informe',
             q: 'Redacta l\'informe inicial per al centre de coordinació (4–6 línies): tipus i origen, classificació i per què, gravetat per víctimes, si és evacuable i què fas, i una necessitat de la població.',
             hint: 'Segueix l\'ordre dels rols del simulacre: escenari, classificació, víctimes i decisions.',
             keys: [['extraordin'], ['natural', 'inundaci', 'riuada'], ['modera'], ['no evacuable', 'campanya'], ['aigua', 'aliment', 'abric', 'sanit', 'llum']],
@@ -290,7 +291,7 @@ export const RAS = [
     color: '#3F4F8F', tint: '#E3E6F2', hero: 'slides/ra2-camp.webp',
     lead: 'Les fases, qui gestiona l\'emergència i com funciona l\'ajuda humanitària.',
     levels: [
-      /* ------------------------------------------------------------ RA2 · N1 */
+      /* ------------------------------------------------------------ U2 · N1 */
       {
         id: 'ra2-1', title: 'Les fases i la gestió del desastre',
         goal: 'Ordenaràs les fases d\'un desastre i classificaràs les mesures de gestió.',
@@ -359,7 +360,7 @@ export const RAS = [
             why: 'Normalment ho fa la protecció civil; on no n\'hi ha ni hi ha recursos mínims, ho fan les organitzacions humanitàries.' },
         ],
       },
-      /* ------------------------------------------------------------ RA2 · N2 */
+      /* ------------------------------------------------------------ U2 · N2 */
       {
         id: 'ra2-2', title: 'Sistemes d\'emergències i protecció civil',
         goal: 'Classificaràs els models d\'emergències, les funcions i els àmbits de la protecció civil.',
@@ -434,11 +435,11 @@ export const RAS = [
             hint: 'La UME és militar; la Creu Roja no depèn del govern.' },
         ],
       },
-      /* ------------------------------------------------------------ RA2 · N3 */
+      /* ------------------------------------------------------------ U2 · N3 */
       {
         id: 'ra2-3', title: 'L\'ajuda humanitària',
         goal: 'Analitzaràs principis, necessitats, actors i marc legal de l\'acció humanitària.',
-        audio: 'fitxa-ra2-3', img: 'slides/ra2-repartiment.webp', imgAlt: 'Repartiment d\'ajuda en un campament (presentació RA2)',
+        audio: 'fitxa-ra2-3', img: 'slides/ra2-repartiment.webp', imgAlt: 'Repartiment d\'ajuda en un campament (presentació de la unitat 2)',
         ideas: [
           ['heart-handshake', 'L\'<b>ajuda humanitària</b> garanteix serveis bàsics a les víctimes; l\'<b>acció humanitària</b> és més àmplia: protecció, prevenció i drets.'],
           ['scale', '4 <b>principis</b> (ONU): humanitat, neutralitat, imparcialitat i independència operativa.'],
@@ -507,28 +508,28 @@ export const RAS = [
             why: 'En l\'ajuda humanitària la legislació està menys desenvolupada que el dret de guerra.' },
         ],
       },
-      /* ------------------------------------------------------------ RA2 · N4 (cas) */
+      /* ------------------------------------------------------------ U2 · N4 (cas) */
       {
-        id: 'ra2-4', case: true, title: 'Cas pràctic · Terratrèmol a Valdària', code: 'EXP-RA2 · Terratrèmol',
+        id: 'ra2-4', case: true, title: 'Cas pràctic · Terratrèmol a Valdària', code: 'EXP-U2 · Terratrèmol',
         goal: 'Coordinaràs la resposta a un terratrèmol en un país que primer no vol ajuda.',
         audio: 'cas-ra2-0', img: 'gen/cas-ra2.webp',
         intro: 'Un terratrèmol de gran magnitud sacseja Valdària, un país amb pocs recursos. Les imatges de satèl·lit mostren una gran destrucció, però el govern afirma que només hi ha uns quants ferits i que els seus serveis d\'emergència són suficients. Formes part de l\'equip de coordinació d\'una organització humanitària que segueix la situació des de fora.',
         tasks: [
           { type: 'video', clip: 'cas-ra2-a', title: 'L\'endemà del sisme', ca: null,
             q: 'Mira el clip i escolta l\'avís.' },
-          { type: 'mc', ca: '1.1', topic: 'Cas RA2 · fases',
+          { type: 'mc', ca: '1.1', topic: 'Cas U2 · fases',
             q: 'Quina fase del desastre comença just ara, quan la terra ha deixat de tremolar?',
             opts: ['Emergència: rescats i atenció sanitària; s\'activen els recursos locals i es demana ajuda externa.', 'Alerta: s\'avisa la població.', 'Impacte: el succés encara passa.', 'Reconstrucció: es refan els edificis.'],
             a: 0, hint: 'La fase que s\'inicia immediatament després del succés.',
             why: 'La capacitat de resposta local en els primers moments condiciona l\'evolució de la situació.' },
-          { type: 'mc', ca: '1.1', topic: 'Cas RA2 · marc legal',
+          { type: 'mc', ca: '1.1', topic: 'Cas U2 · marc legal',
             q: 'Pot la comunitat internacional enviar ajuda sense l\'autorització del govern de Valdària?',
             opts: ['No: el dret internacional prioritza la sobirania de l\'Estat. Cal que el país, o l\'ONU en nom seu, llanci una crida internacional.', 'Sí: el dret a rebre ajuda està per sobre de la sobirania.', 'Sí, si ho decideix una ONG.', 'Només si hi envia la UME.'],
             a: 0, hint: 'Dificultats legals de l\'acció humanitària.',
             why: 'Si un Estat no demana ajuda o la demana tard, posa en risc la vida de les persones; per això la labor diplomàtica és bàsica.' },
           { type: 'video', clip: 'cas-ra2-b', title: 'Crida internacional', alert: true, ca: null,
             q: 'Tres dies després, el govern llança una crida internacional d\'emergència. Arriben els primers avions i combois.' },
-          { type: 'match', ca: '1.1', topic: 'Cas RA2 · actors',
+          { type: 'match', ca: '1.1', topic: 'Cas U2 · actors',
             q: 'Assigna cada tasca a l\'organització que la fa.',
             pairs: [
               ['OCHA', 'Reunir totes les agències i decidir qui fa què'],
@@ -541,12 +542,12 @@ export const RAS = [
             ],
             hint: 'L\'AECID és l\'agència espanyola; l\'ERCC, el centre europeu.',
             why: 'Després de la crida hi actuen alhora organitzacions governamentals, intergovernamentals i ONG.' },
-          { type: 'mc', ca: '1.1', topic: 'Cas RA2 · principis',
+          { type: 'mc', ca: '1.1', topic: 'Cas U2 · principis',
             q: 'Un grup armat ofereix escortar els camions si l\'ajuda es reparteix només als seus barris. Què fas?',
             opts: ['Rebutjar la condició i repartir segons les necessitats: es respecten la imparcialitat i la neutralitat.', 'Acceptar-la per anar més de pressa.', 'Acceptar-la només el primer dia.', 'Deixar de repartir ajuda a tota la zona.'],
             a: 0, hint: 'L\'ajuda no es pot donar a un sol grup ni afavorir una part.',
             why: 'Imparcialitat: segons l\'estat i les necessitats, sense discriminació. Neutralitat: cap acte favorable a una part.' },
-          { type: 'sort', ca: '1.9', topic: 'Cas RA2 · necessitats',
+          { type: 'sort', ca: '1.9', topic: 'Cas U2 · necessitats',
             q: 'Al campament arriben aquests recursos. A quina necessitat bàsica responen?',
             bins: [{ id: 's', label: 'Atenció sanitària', icon: 'first-aid-kit' }, { id: 'w', label: 'Aigua potable', icon: 'droplet' }, { id: 'f', label: 'Aliment', icon: 'bread' }, { id: 'a', label: 'Abric', icon: 'tent' }],
             cards: [['Hospital de campanya', 's'], ['Vacunes i pla contra epidèmies', 's'], ['Pastilles potabilitzadores i dipòsits', 'w'], ['Latrines i punts d\'higiene', 'w'], ['Sacs d\'arròs i farina', 'f'], ['Cuines comunitàries', 'f'], ['Tendes familiars', 'a'], ['Mantes per a la nit', 'a']],
@@ -554,18 +555,18 @@ export const RAS = [
             why: 'Les quatre necessitats bàsiques: atenció sanitària, aigua potable, aliment i abric.' },
           { type: 'video', clip: 'cas-ra2-c', title: 'Setmanes després', ca: null,
             q: 'Setmanes després, el campament funciona i comença la reconstrucció de l\'escola.' },
-          { type: 'sort', ca: '1.1', topic: 'Cas RA2 · gestió',
+          { type: 'sort', ca: '1.1', topic: 'Cas U2 · gestió',
             q: 'Mesura de resposta o de recuperació?',
             bins: [{ id: 'r', label: 'Resposta', icon: 'urgent' }, { id: 'c', label: 'Recuperació', icon: 'hammer' }],
             cards: [['Rescatar persones atrapades', 'r'], ['Muntar el campament', 'r'], ['Repartir aigua els primers dies', 'r'], ['Reconstruir l\'escola', 'c'], ['Restablir l\'aigua i la llum', 'c'], ['Valorar els danys dels edificis', 'c']],
             hint: 'La rehabilitació inclou restablir serveis i valorar danys.',
             why: 'Resposta: durant el succés i just després. Recuperació: després, per tornar la zona al seu estat.' },
-          { type: 'mc', ca: '1.1', topic: 'Cas RA2 · Esfera',
+          { type: 'mc', ca: '1.1', topic: 'Cas U2 · Esfera',
             q: 'Segons el Codi de Conducta d\'Esfera, com s\'ha de repartir l\'ajuda al campament?',
             opts: ['No es condiciona per raça, credo o nacionalitat; les prioritats es fixen només segons les necessitats.', 'Primer a qui doni suport al govern.', 'Només a qui tingui documentació en regla.', 'A qui arribi abans al punt de repartiment.'],
             a: 0, hint: 'És el punt 2 del Codi de Conducta.',
             why: 'El primer és el deure humanitari; l\'ajuda no es condiciona i no s\'utilitza per afavorir cap opinió política o religiosa.' },
-          { type: 'open', ca: '1.1', topic: 'Cas RA2 · informe',
+          { type: 'open', ca: '1.1', topic: 'Cas U2 · informe',
             q: 'Escriu el missatge de coordinació (4–6 línies): en quina fase som, per què calia la crida internacional, 3 organitzacions amb sigla i funció, un principi que has defensat i les 4 necessitats bàsiques.',
             hint: 'Recorda la sobirania de l\'Estat, les sigles de l\'ONU i la UE i les 4 necessitats: atenció sanitària, aigua, aliment i abric.',
             keys: [['emergència', 'reconstrucci', 'recuperaci'], ['crida', 'sobirania'], ['ocha', 'pma', 'unicef', 'acnur', 'ercc', 'echo', 'aecid', 'msf', 'creu roja'], ['imparcial', 'neutral', 'humanitat', 'independ'], ['aigua'], ['aliment'], ['abric'], ['sanit']],

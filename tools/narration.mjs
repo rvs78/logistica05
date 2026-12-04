@@ -7,9 +7,9 @@ const say = s => strip(s)
   .replace(/\b112\b/g, 'u u dos').replace(/\bAECID\b/g, 'aecid').replace(/\bONG\b/g, 'o ena ge').replace(/\bECHO\b/g, 'eco')
   .replace(/\bERCC\b/g, 'e erra ce ce').replace(/\bOCHA\b/g, 'ocha').replace(/\bPMA\b/g, 'pe ema a').replace(/\bUME\b/g, 'ume').replace(/\bPEM\b/g, 'pem')
   .replace(/\bOIG\b/g, 'o i ge').replace(/\bTPI\b/g, 'te pe i').replace(/\bTEDH\b/g, 'te e de hac').replace(/\bRSI\b/g, 'erra essa i').replace(/\bPNUD\b/g, 'pe nud')
-  .replace(/\bCA\b/g, 'ce a').replace(/→/g, ', ').replace(/(\d+)–(\d+)/g, '$1 a $2').replace(/< ?1 km/g, 'menys d\'un quilòmetre').replace(/> ?10 km/g, 'més de deu quilòmetres')
-  .replace(/1–10 km/g, 'd\'un a deu quilòmetres').replace(/< ?6 h/g, 'menys de sis hores').replace(/> ?24 h/g, 'més de vint-i-quatre hores').replace(/≥ ?1\.000/g, 'mil o més').replace(/(\d) h\b/g, '$1 hores').replace(/(\d) km\b/g, '$1 quilòmetres').replace(/·/g, ',');
-const sentences = t => strip(t).split(/(?<=[.!?:])\s+(?=[A-ZÀ-Ú«])/).filter(Boolean);
+  .replace(/\bCA\b/g, 'ce a').replace(/→/g, ', ').replace(/(\d+)–(\d+)/g, '$1 a $2').replace(/< ?1 h\b/g, 'menys d\'una hora').replace(/d'1 h\b/g, 'd\'una hora').replace(/\bMSF\b/g, 'Metges Sense Fronteres').replace(/\bOMS\b/g, 'o ema essa').replace(/\bUE\b/g, 'u e').replace(/< ?1 km/g, 'menys d\'un quilòmetre').replace(/> ?10 km/g, 'més de deu quilòmetres')
+  .replace(/1–10 km/g, 'd\'un a deu quilòmetres').replace(/< ?6 h/g, 'menys de sis hores').replace(/> ?24 h/g, 'més de vint-i-quatre hores').replace(/≥ ?1\.000/g, 'mil o més').replace(/(\d) h\b/g, '$1 hores').replace(/(\d) km\b/g, '$1 quilòmetres').replace(/\s·\s/g, ', ');
+const sentences = t => strip(t).split(/(?<=[.!?])\s+(?=[A-ZÀ-Ú«0-9])/).filter(Boolean);
 const out = {};
 for (const ra of RAS) for (const L of ra.levels) {
   if (L.case) {
