@@ -1,0 +1,512 @@
+{
+ "fitxa-ra1-1": {
+  "total": 42.984,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 2.672,
+    "text": "Què és una emergència extraordinària."
+   },
+   {
+    "start": 3.052,
+    "end": 13.964,
+    "text": "La frontera entre una emergència ordinària i una extraordinària és el desequilibri entre les necessitats sobtades de la població i els recursos locals disponibles."
+   },
+   {
+    "start": 14.344,
+    "end": 21.144,
+    "text": "L'extraordinària té afectació col·lectiva i exigeix mobilitzar els poders públics i plans especials."
+   },
+   {
+    "start": 21.524,
+    "end": 30.932,
+    "text": "Segons l'ONU, un desastre és una disrupció greu del funcionament de la comunitat per la interacció entre amenaça, exposició i vulnerabilitat."
+   },
+   {
+    "start": 31.312,
+    "end": 36.176,
+    "text": "El desastre apareix quan el risc sobrepassa la capacitat de resposta de la comunitat."
+   },
+   {
+    "start": 36.556,
+    "end": 42.204,
+    "text": "Per l'origen, els desastres són naturals, tecnològics, sociològics o biològics."
+   }
+  ]
+ },
+ "fitxa-ra1-2": {
+  "total": 49.848,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 1.808,
+    "text": "Classificar un desastre."
+   },
+   {
+    "start": 2.188,
+    "end": 9.804,
+    "text": "Velocitat d'instauració: sobtada (explosions, sismes) o lenta (sequeres, crisis alimentàries)."
+   },
+   {
+    "start": 10.184,
+    "end": 17.208,
+    "text": "Durada: curta (menys d'1 h), mitjana (2 a 24 h) o perllongada (més de 24 h)."
+   },
+   {
+    "start": 17.588,
+    "end": 29.828,
+    "text": "Víctimes (qualsevol persona afectada): menor 20–100 o 10–50 hospitalitzats · moderat 100–500 o 50–250 · major més de 500 o més de 250."
+   },
+   {
+    "start": 30.208,
+    "end": 39.136,
+    "text": "Calamitat pública: danys acumulatius pel col·lapse perllongat dels serveis bàsics (aigua, llum, clavegueram, subministraments)."
+   },
+   {
+    "start": 39.516,
+    "end": 49.068,
+    "text": "Efectes: directes (ferits, morts, destrucció), indirectes (sense aigua ni llum, vies tallades) i tardans (brots, estrès posttraumàtic)."
+   }
+  ]
+ },
+ "fitxa-ra1-3": {
+  "total": 56.144,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 1.6,
+    "text": "Analitzar l'escenari."
+   },
+   {
+    "start": 1.98,
+    "end": 9.564,
+    "text": "Factors potenciadors: climatologia, condicions geològiques, densitat de població i nivell socioeconòmic."
+   },
+   {
+    "start": 9.944,
+    "end": 16.152,
+    "text": "Escenaris: medis de transport, industrials, urbans i desastres naturals oberts."
+   },
+   {
+    "start": 16.532,
+    "end": 18.34,
+    "text": "L'espai decideix el rescat."
+   },
+   {
+    "start": 18.72,
+    "end": 40.208,
+    "text": "Avaluació: extensió (petita < 1 km, mitjana 1–10 km, gran > 10 km), població afectada (moderada 25–99, mitjana 100–999, greu ≥ 1.000) i temps de rescat (curta < 6 h, mitjana 6–24 h, perllongada > 24 h)."
+   },
+   {
+    "start": 40.588,
+    "end": 44.62,
+    "text": "Evacuable si les vies funcionen i els hospitals tenen capacitat."
+   },
+   {
+    "start": 45.0,
+    "end": 49.256,
+    "text": "No evacuable: cal muntar hospitals de campanya sobre el terreny."
+   },
+   {
+    "start": 49.636,
+    "end": 55.364,
+    "text": "Cadena logística sanitària: valoració → aprovisionament → transport → distribució."
+   }
+  ]
+ },
+ "cas-ra1-0": {
+  "total": 25.736,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 1.76,
+    "text": "Són les sis del matí."
+   },
+   {
+    "start": 2.14,
+    "end": 10.812,
+    "text": "Després de dos dies de pluges intenses, el riu Riberal es desborda i l'aigua envaeix carrers i baixos de tres pobles de la mateixa comarca."
+   },
+   {
+    "start": 11.192,
+    "end": 14.728,
+    "text": "Dues carreteres estan tallades i hi ha persones aïllades."
+   },
+   {
+    "start": 15.108,
+    "end": 18.244,
+    "text": "Continua plovent i el nivell del riu encara puja."
+   },
+   {
+    "start": 18.624,
+    "end": 23.136,
+    "text": "Ets el TES de la primera unitat que arriba al centre de coordinació avançat."
+   },
+   {
+    "start": 23.516,
+    "end": 24.956,
+    "text": "Analitza la situació."
+   }
+  ]
+ },
+ "cas-ra1-a": {
+  "total": 4.924,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 4.144,
+    "text": "Mira el clip d'arribada i escolta l'avís del centre de coordinació."
+   }
+  ]
+ },
+ "cas-ra1-b": {
+  "total": 12.34,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 4.208,
+    "text": "La pluja s'intensifica i una tercera carretera queda tallada."
+   },
+   {
+    "start": 4.588,
+    "end": 8.652,
+    "text": "L'aigua s'acosta a un altre nucli i augmenten les persones aïllades."
+   },
+   {
+    "start": 9.032,
+    "end": 11.56,
+    "text": "L'hospital comarcal queda inaccessible."
+   }
+  ]
+ },
+ "cas-ra1-c": {
+  "total": 4.108,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 3.328,
+    "text": "L'hospital de campanya ja funciona a la zona alta."
+   }
+  ]
+ },
+ "fitxa-ra2-1": {
+  "total": 50.016,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 2.704,
+    "text": "Les fases i la gestió del desastre."
+   },
+   {
+    "start": 3.084,
+    "end": 6.204,
+    "text": "Interdesastres: no hi ha cap succés previst."
+   },
+   {
+    "start": 6.584,
+    "end": 10.92,
+    "text": "És el temps de la preparació: mesures preventives i pla d'emergència."
+   },
+   {
+    "start": 11.3,
+    "end": 14.1,
+    "text": "Alerta: hi ha dades que el succés és imminent."
+   },
+   {
+    "start": 14.48,
+    "end": 17.536,
+    "text": "S'informa la població i es preactiven els equips."
+   },
+   {
+    "start": 17.916,
+    "end": 20.092,
+    "text": "Impacte: el succés passa."
+   },
+   {
+    "start": 20.472,
+    "end": 24.92,
+    "text": "S'activa el pla, se'n fa el seguiment i es recull la informació de danys."
+   },
+   {
+    "start": 25.3,
+    "end": 27.812,
+    "text": "Emergència: just després."
+   },
+   {
+    "start": 28.192,
+    "end": 35.024,
+    "text": "Prioritat: rescats i atenció sanitària; s'activen els recursos locals i es demana ajuda externa."
+   },
+   {
+    "start": 35.404,
+    "end": 38.268,
+    "text": "Reconstrucció: deixar la zona com abans."
+   },
+   {
+    "start": 38.648,
+    "end": 39.912,
+    "text": "Es pot allargar molt."
+   },
+   {
+    "start": 40.292,
+    "end": 49.236,
+    "text": "Segons l'ONU, la gestió de desastres és l'organització, la planificació i l'aplicació de mesures de preparació, resposta i recuperació."
+   }
+  ]
+ },
+ "fitxa-ra2-2": {
+  "total": 58.296,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 3.04,
+    "text": "Sistemes d'emergències i protecció civil."
+   },
+   {
+    "start": 3.42,
+    "end": 9.692,
+    "text": "Model europeu: número únic 112 i centres que valoren la demanda en el moment de la trucada."
+   },
+   {
+    "start": 10.072,
+    "end": 15.112,
+    "text": "Model angloamericà: sense regulació sanitària, amb paramèdics."
+   },
+   {
+    "start": 15.492,
+    "end": 21.956,
+    "text": "A Espanya, el 112 el presten les comunitats autònomes; hi ha personal sanitari que valora les demandes."
+   },
+   {
+    "start": 22.336,
+    "end": 25.76,
+    "text": "La protecció civil actua abans, durant i després."
+   },
+   {
+    "start": 26.14,
+    "end": 33.036,
+    "text": "Funcions: previsió, prevenció, planificació, intervenció, informació i rehabilitació."
+   },
+   {
+    "start": 33.416,
+    "end": 43.896,
+    "text": "Àmbits: municipal (PEM i voluntaris) · autonòmic (pla territorial i plans especials) · estatal (Direcció General de Protecció Civil i Emergències)."
+   },
+   {
+    "start": 44.276,
+    "end": 47.028,
+    "text": "Coordina el Consell Nacional de Protecció Civil."
+   },
+   {
+    "start": 47.408,
+    "end": 53.136,
+    "text": "La UME és un recurs que es pot sol·licitar, però no forma part del Sistema Nacional de Protecció Civil."
+   },
+   {
+    "start": 53.516,
+    "end": 57.516,
+    "text": "La Creu Roja és una ONG: albergs, aliments i abric."
+   }
+  ]
+ },
+ "fitxa-ra2-3": {
+  "total": 53.036,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 1.664,
+    "text": "L'ajuda humanitària."
+   },
+   {
+    "start": 2.044,
+    "end": 11.052,
+    "text": "L'ajuda humanitària garanteix serveis bàsics a les víctimes; l'acció humanitària és més àmplia: protecció, prevenció i drets."
+   },
+   {
+    "start": 11.432,
+    "end": 17.384,
+    "text": "4 principis (ONU): humanitat, neutralitat, imparcialitat i independència operativa."
+   },
+   {
+    "start": 17.764,
+    "end": 23.78,
+    "text": "4 necessitats bàsiques: atenció sanitària, aigua potable, aliment i abric."
+   },
+   {
+    "start": 24.16,
+    "end": 31.104,
+    "text": "Actors, després d'una crida internacional: governamentals (AECID), intergovernamentals (ONU:"
+   },
+   {
+    "start": 31.484,
+    "end": 36.332,
+    "text": "OCHA, PMA, ACNUR, PNUD, UNICEF, OMS, FAO · UE:"
+   },
+   {
+    "start": 36.712,
+    "end": 40.92,
+    "text": "ECHO, ERCC) i ONG (Creu Roja, MSF…)."
+   },
+   {
+    "start": 41.3,
+    "end": 48.532,
+    "text": "Marc legal: dret internacional públic, convencions de Ginebra i La Haia, TPI, TEDH, RSI."
+   },
+   {
+    "start": 48.912,
+    "end": 52.256,
+    "text": "El dret internacional prioritza la sobirania de l'Estat."
+   }
+  ]
+ },
+ "cas-ra2-0": {
+  "total": 21.876,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 5.152,
+    "text": "Un terratrèmol de gran magnitud sacseja Valdària, un país amb pocs recursos."
+   },
+   {
+    "start": 5.532,
+    "end": 14.86,
+    "text": "Les imatges de satèl·lit mostren una gran destrucció, però el govern afirma que només hi ha uns quants ferits i que els seus serveis d'emergència són suficients."
+   },
+   {
+    "start": 15.24,
+    "end": 21.096,
+    "text": "Formes part de l'equip de coordinació d'una organització humanitària que segueix la situació des de fora."
+   }
+  ]
+ },
+ "cas-ra2-a": {
+  "total": 2.94,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 2.16,
+    "text": "Mira el clip i escolta l'avís."
+   }
+  ]
+ },
+ "cas-ra2-b": {
+  "total": 8.552,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 5.12,
+    "text": "Tres dies després, el govern llança una crida internacional d'emergència."
+   },
+   {
+    "start": 5.5,
+    "end": 7.772,
+    "text": "Arriben els primers avions i combois."
+   }
+  ]
+ },
+ "cas-ra2-c": {
+  "total": 5.996,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 5.216,
+    "text": "Setmanes després, el campament funciona i comença la reconstrucció de l'escola."
+   }
+  ]
+ },
+ "capsula-ra1": {
+  "total": 48.956,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 3.376,
+    "text": "Les emergències extraordinàries, en un minut."
+   },
+   {
+    "start": 3.756,
+    "end": 7.932,
+    "text": "Una emergència és ordinària quan els recursos del lloc n'hi ha prou."
+   },
+   {
+    "start": 8.312,
+    "end": 16.008,
+    "text": "És extraordinària quan hi ha un desequilibri greu entre les necessitats i els recursos locals, i cal mobilitzar els poders públics."
+   },
+   {
+    "start": 16.388,
+    "end": 20.884,
+    "text": "El risc de desastre combina l'amenaça, l'exposició i la vulnerabilitat."
+   },
+   {
+    "start": 21.264,
+    "end": 24.672,
+    "text": "Si supera la capacitat de resposta, apareix el desastre."
+   },
+   {
+    "start": 25.052,
+    "end": 30.636,
+    "text": "Per l'origen, els desastres són naturals, tecnològics, sociològics o biològics."
+   },
+   {
+    "start": 31.016,
+    "end": 36.392,
+    "text": "També es classifiquen pel temps i pel nombre de víctimes: menor, moderat o major."
+   },
+   {
+    "start": 36.772,
+    "end": 41.54,
+    "text": "Després s'analitza l'escenari: és evacuable o cal un hospital de campanya?"
+   },
+   {
+    "start": 41.92,
+    "end": 48.176,
+    "text": "La cadena logística ho fa possible: valoració, aprovisionament, transport i distribució."
+   }
+  ]
+ },
+ "capsula-ra2": {
+  "total": 52.368,
+  "cues": [
+   {
+    "start": 0.4,
+    "end": 2.896,
+    "text": "La gestió dels desastres, en un minut."
+   },
+   {
+    "start": 3.276,
+    "end": 10.476,
+    "text": "Un desastre passa per cinc fases: interdesastres, alerta, impacte, emergència i reconstrucció."
+   },
+   {
+    "start": 10.856,
+    "end": 15.16,
+    "text": "Gestionar-lo és planificar mesures de preparació, resposta i recuperació."
+   },
+   {
+    "start": 15.54,
+    "end": 22.58,
+    "text": "A Europa, el 112 és el número únic d'emergències; a Espanya el gestionen les comunitats autònomes."
+   },
+   {
+    "start": 22.96,
+    "end": 30.784,
+    "text": "La protecció civil actua abans, durant i després, en tres àmbits: municipal, autonòmic i estatal."
+   },
+   {
+    "start": 31.164,
+    "end": 34.988,
+    "text": "Quan un país queda desbordat, llança una crida internacional."
+   },
+   {
+    "start": 35.368,
+    "end": 44.168,
+    "text": "Hi actuen organitzacions governamentals com l'AECID, intergovernamentals com l'ONU i la Unió Europea, i ONG com la Creu Roja."
+   },
+   {
+    "start": 44.548,
+    "end": 51.588,
+    "text": "Totes segueixen quatre principis: humanitat, neutralitat, imparcialitat i independència operativa."
+   }
+  ]
+ }
+}
