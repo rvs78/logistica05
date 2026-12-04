@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Correcció de la prova · Unitat 2 La gestió dels desastres · Logística sanitària</title>
+<meta name="description" content="Correcció interactiva a la pissarra digital de la prova de la unitat 2 (RA1) La gestió dels desastres · 0053 Logística sanitària en emergències · TES 1M · ISVH. Nota en temps real.">
+<meta name="theme-color" content="#1E2742">
+<link rel="preload" as="font" type="font/woff2" href="./fonts/dm-serif-display-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/dm-sans-latin-wght-normal.woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M3 8h9l5 8-5 8H3l5-8z' fill='%232F6B3E'/><path d='M15 8h9l5 8-5 8h-9l5-8z' fill='%23A9502A'/></svg>">
+<style>
+@font-face{font-family:'DM Serif Display';font-weight:400;font-display:swap;src:url('./fonts/dm-serif-display-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'DM Serif Display';font-weight:400;font-display:swap;src:url('./fonts/dm-serif-display-latin-ext-400-normal.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:'DM Sans';font-weight:100 1000;font-display:swap;src:url('./fonts/dm-sans-latin-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'DM Sans';font-weight:100 1000;font-display:swap;src:url('./fonts/dm-sans-latin-ext-wght-normal.woff2') format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;font-display:swap;src:url('./fonts/atkinson-hyperlegible-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:700;font-display:swap;src:url('./fonts/atkinson-hyperlegible-latin-700-normal.woff2') format('woff2')}
+:root{
+  --cover:#1E2742;--cover-2:#2A3557;--cover-3:#3F4F8F;--cover-ink:#F4F5FA;--cover-muted:#B9BFDC;
+  --page:#E3E6F2;--page-dot:#cdd2e7;--paper:#FFFDF9;
+  --ink:#1E2742;--ink-2:#4A5270;--line:#D5D9EA;
+  --foil:#F2B38F;--foil-deep:#A9502A;
+  --ok:#2F6B3E;--ok-soft:#E2F1E1;--err:#B3261E;--err-soft:#FBE3E1;
+  --sys:#3F4F8F;--sys-soft:#E9EBF6;
+  --r-m:14px;--r-l:22px;
+  --display:'DM Serif Display',Georgia,serif;
+  --ui:'DM Sans',system-ui,sans-serif;
+  --text:'DM Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+  color-scheme:light;
+}
+html.easy{--text:'Atkinson Hyperlegible',system-ui,sans-serif;--ui:'Atkinson Hyperlegible',system-ui,sans-serif}
+[hidden]{display:none!important}
+*{box-sizing:border-box;min-width:0}
+html{font-size:clamp(15px,.55vw + 8px,21px);touch-action:manipulation}
+body{margin:0;font-family:var(--text);font-size:1rem;line-height:1.45;color:var(--ink);overflow-x:clip;
+  background:radial-gradient(circle at 1px 1px,var(--page-dot) 1.4px,transparent 1.6px) 0 0/14px 14px,var(--page);min-height:100vh;
+  -webkit-tap-highlight-color:transparent}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--foil-deep);outline-offset:3px;border-radius:6px}
+.wrap{padding-left:max(2.5vw,16px,env(safe-area-inset-left,0px));padding-right:max(2.5vw,16px,env(safe-area-inset-right,0px))}
+
+/* capçalera */
+header{position:sticky;top:0;z-index:20;background:var(--cover);color:var(--cover-ink);border-bottom:3px solid var(--cover-3);box-shadow:0 10px 24px -14px rgb(0 0 0/.7);
+  transition:transform .32s var(--ease),box-shadow .32s}
+header.hid{transform:translateY(calc(-100% - 8px));box-shadow:none}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:center;padding-block:.7rem .5rem}
+.brand{display:flex;gap:.8rem;align-items:center}
+.brand svg{width:2.8rem;height:2.8rem;flex:none}
+.brand h1{font-size:clamp(1.5rem,2.3vw,2.3rem)}
+.brand p{margin:.15rem 0 0;color:var(--cover-muted);font-size:.85rem}
+.score{display:flex;align-items:stretch;gap:.6rem}
+.dose{display:flex;align-items:center;gap:.7rem;background:var(--paper);color:var(--ink);border-radius:var(--r-m);padding:.3rem .9rem .3rem .6rem;box-shadow:inset 0 0 0 3px var(--foil),inset 0 0 0 5px #fff}
+.dose .n{font-family:var(--display);font-size:clamp(2.3rem,3.4vw,3.4rem);line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dose .n small{font-size:.45em;color:var(--ink-2)}
+.dose .k{font-size:.8rem;line-height:1.3;display:flex;flex-direction:column;white-space:nowrap}
+.dose .k b{font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:3rem;padding:.45em 1.2em;border:0;border-radius:var(--r-m);
+  font-family:var(--ui);font-weight:700;font-size:1.1rem;background:var(--foil);color:var(--ink);
+  box-shadow:0 10px 20px -10px rgb(0 0 0/.6);transition:transform .12s var(--ease),background .15s}
+.btn:hover{background:#f6c6aa}
+.btn:active{transform:translateY(2px) scale(.98)}
+.btn.ghost{background:transparent;box-shadow:inset 0 0 0 2px currentColor}
+.btn.ghost:hover{background:rgb(0 0 0/.05)}
+.btn.ink{background:var(--cover);color:var(--cover-ink)}
+.btn.ink:hover{background:var(--cover-2)}
+.btn:disabled{opacity:.35;cursor:default}
+.finish{align-self:center}
+.icon{align-self:center;min-width:3rem;padding:.45em .8em;background:var(--cover-2);color:var(--cover-ink);box-shadow:inset 0 0 0 2px var(--cover-muted)}
+.icon:hover{background:var(--cover-3)}
+.icon svg{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.icon[aria-pressed=true]{background:var(--foil);color:var(--ink);box-shadow:none}
+.fs .off{display:none}.is-fs .fs .on{display:none}.is-fs .fs .off{display:block}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.tab{border:0;border-radius:12px 12px 0 0;background:var(--cover-2);color:var(--cover-ink);padding:.4rem .75rem .35rem;min-height:3.1rem;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left}
+.tab b{font-family:var(--ui);font-weight:700;font-size:1rem;line-height:1.1}
+.tab span{font-size:.78rem;color:var(--cover-muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tab.full span{color:var(--foil)}
+.tab[aria-selected=true]{background:var(--page);color:var(--ink)}
+.tab[aria-selected=true] span{color:var(--ink-2)}
+
+/* full */
+main{padding-block:1.4rem 2.5rem}
+.sheet{background:var(--paper);border-radius:var(--r-l);padding:clamp(1rem,2vw,1.8rem);box-shadow:0 0 0 3px #fff,0 18px 34px -16px rgb(30 39 66/.55);max-width:1500px;margin:0 auto}
+.exh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:start;border-bottom:3px dashed var(--line);padding-bottom:.9rem;margin-bottom:1.1rem}
+.exh .tag{display:inline-grid;place-items:center;flex:none;width:3rem;height:3rem;border-radius:50%;background:var(--cover);color:var(--foil);font-family:var(--display);font-size:1.7rem;margin-right:.7rem}
+.exh h2{font-size:clamp(1.9rem,2.8vw,2.8rem);display:flex;align-items:center}
+.exh p{margin:.5rem 0 0;color:var(--ink-2);max-width:62em}
+.tools{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+.tools .btn{font-size:1rem;min-height:2.8rem}
+.pts{font-family:var(--display);font-size:clamp(2.3rem,3.2vw,3.2rem);line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+.pts small{font-size:.45em;color:var(--ink-2)}
+.bar{height:.6rem;border-radius:9px;background:var(--line);overflow:hidden;margin-top:.5rem;width:10rem;margin-left:auto}
+.bar i{display:block;height:100%;background:var(--ok);transition:width .3s var(--ease)}
+.part{margin-top:1.4rem}
+.part:first-of-type{margin-top:0}
+.ph{display:flex;gap:.8rem;align-items:baseline;justify-content:space-between;margin-bottom:.7rem}
+.ph h3{font-family:var(--ui);font-weight:600;font-size:1.2rem;line-height:1.35}
+.ph .v{font-family:var(--display);font-size:1.4rem;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)}
+
+.ok{background:var(--ok)!important;color:#fff!important;box-shadow:none!important}
+.ko{background:var(--err-soft)!important;color:var(--err)!important;box-shadow:inset 0 0 0 3px var(--err)!important}
+.hint{box-shadow:inset 0 0 0 3px var(--ok)!important}
+
+.q{border-radius:var(--r-m);background:#fff;box-shadow:inset 0 0 0 2px var(--line);padding:.9rem 1rem;margin-bottom:.7rem}
+.q .t{font-weight:600;margin-bottom:.6rem;font-size:1.1rem}
+u{text-underline-offset:5px;text-decoration-thickness:2px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:.5rem}
+.opts.short{grid-template-columns:repeat(auto-fit,minmax(11em,1fr))}
+.opt{display:flex;gap:.6rem;align-items:flex-start;border:0;border-radius:12px;background:var(--paper);box-shadow:inset 0 0 0 2px var(--line);padding:.7rem .9rem;text-align:left;min-height:3.2rem;font-size:1.05rem}
+.opt:hover{box-shadow:inset 0 0 0 2px var(--cover-3)}
+.opt b{flex:none;display:grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:8px;background:var(--sys-soft);color:var(--sys);font-weight:800}
+.opt.ok b,.opt.ko b{background:rgb(255 255 255/.25);color:inherit}
+.why{margin-top:.6rem;font-size:.95rem;color:var(--ink-2);border-left:5px solid var(--sys);padding:.2rem .7rem}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+.vf{border-radius:var(--r-m);background:#fff;box-shadow:inset 0 0 0 2px var(--line);padding:.6rem .8rem}
+.vf .in{display:grid;grid-template-columns:2rem minmax(0,1fr) auto;gap:.7rem;align-items:center}
+.lt{font-family:var(--display);font-size:1.5rem;color:var(--sys)}
+.vf .bb{display:flex;gap:.4rem}
+.vf .bb button{width:4rem;height:3.3rem;border:0;border-radius:12px;background:var(--paper);box-shadow:inset 0 0 0 2px var(--line);font-family:var(--ui);font-weight:800;font-size:1.5rem}
+
+.bank{position:sticky;top:var(--hh,9rem);z-index:10;background:var(--cover);border-radius:var(--r-m);padding:.7rem .8rem .8rem;margin-bottom:1rem;box-shadow:0 12px 22px -14px rgb(0 0 0/.8);transition:top .32s var(--ease)}
+.bank .h{font-size:.85rem;color:var(--cover-muted);margin-bottom:.5rem}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem}
+.chip{display:inline-flex;align-items:center;gap:.5rem;min-height:3.2rem;padding:.5rem 1rem .5rem .75rem;border:0;border-radius:12px;background:var(--paper);color:var(--ink);
+  font-family:var(--ui);font-weight:700;font-size:1.2rem;line-height:1.05;text-align:left;box-shadow:inset 0 0 0 3px var(--sys),inset 0 0 0 5px #fff,0 6px 14px -6px rgb(0 0 0/.7);transition:transform .18s var(--ease)}
+.chip::before{content:'';flex:none;width:.7rem;height:.7rem;border-radius:50%;background:var(--sys);box-shadow:0 0 0 2.5px #fff,0 0 0 4px var(--sys)}
+.chip.num{min-width:3.6rem;justify-content:center;font-size:1.45rem;font-variant-numeric:tabular-nums}
+.chip.num::before{display:none}
+.chip.sel{transform:translateY(-4px) scale(1.05);background:#fff1e8;box-shadow:inset 0 0 0 4px var(--foil-deep),inset 0 0 0 6px #fff,0 10px 20px -8px rgb(0 0 0/.8)}
+.chip.used{opacity:.25}
+.row{display:grid;grid-template-columns:2rem minmax(0,1fr) minmax(8em,12em);gap:.7rem;align-items:center;border-radius:var(--r-m);background:#fff;box-shadow:inset 0 0 0 2px var(--line);padding:.5rem .8rem;margin-bottom:.45rem}
+.row.narrow{grid-template-columns:2rem minmax(0,1fr) 6.5em}
+.slot{min-height:3.2rem;width:100%;border:3px dashed #a6acc9;border-radius:12px;background:#f5f6fc;padding:.3rem .7rem;font-family:var(--ui);font-weight:700;font-size:1.2rem;color:var(--ink-2)}
+.slot.armed{border-color:var(--foil-deep);background:#fff1e8}
+.slot.fill{border-style:solid;color:var(--ink)}
+.rel{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:1.2rem}
+.prow{display:grid;grid-template-columns:minmax(0,1fr) 5.5rem;gap:.6rem;align-items:center;margin-bottom:.45rem;border-radius:var(--r-m);background:#fff;box-shadow:inset 0 0 0 2px var(--line);padding:.35rem .4rem .35rem .9rem}
+.prow b{font-size:1.15rem}
+.desc{display:flex;flex-direction:column;gap:.45rem;position:sticky;top:var(--hh,9rem);align-self:start;transition:top .32s var(--ease)}
+.dchip{display:flex;gap:.6rem;align-items:flex-start;border:0;border-radius:12px;background:var(--paper);padding:.5rem .8rem;text-align:left;min-height:2.9rem;box-shadow:inset 0 0 0 3px var(--sys),inset 0 0 0 5px #fff;font-size:1rem}
+.dchip b{font-family:var(--display);font-size:1.4rem;line-height:1;color:var(--sys)}
+.dchip.sel{background:#fff1e8;box-shadow:inset 0 0 0 4px var(--foil-deep),inset 0 0 0 6px #fff}
+.dchip.used{opacity:.3}
+.sense{display:grid;grid-template-columns:minmax(10em,20em) minmax(0,1fr);gap:.7rem;align-items:center;border-radius:var(--r-m);background:#fff;box-shadow:inset 0 0 0 2px var(--line);padding:.5rem .8rem;margin-bottom:.45rem}
+.sense > b{font-size:1.08rem}
+.sense .bb{display:flex;flex-wrap:wrap;gap:.4rem}
+.sense .bb button{border:0;border-radius:12px;background:var(--paper);box-shadow:inset 0 0 0 2px var(--line);padding:.45rem 1rem;min-height:3rem;font-weight:700;min-width:5.5rem}
+.case{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.2rem;align-items:start;background:var(--sys-soft);border-radius:var(--r-m);border-left:10px solid var(--sys);padding:1rem 1.2rem;margin-bottom:1.1rem;font-size:1.08rem}
+.case p{margin:0 0 .5rem}.case p:last-child{margin:0}
+.case img{width:min(22rem,30vw);height:auto;border-radius:12px;display:block;box-shadow:0 0 0 3px #fff}
+.open{border-radius:var(--r-m);background:#fff;box-shadow:inset 0 0 0 2px var(--line);padding:.9rem 1rem;margin-bottom:.8rem}
+.open .t{font-weight:600;font-size:1.1rem}
+.open textarea{display:block;width:100%;min-height:6.5rem;margin-top:.7rem;border:2px solid var(--line);border-radius:12px;background:var(--paper);padding:.7rem .8rem;font-size:1.05rem;line-height:1.45;resize:vertical}
+.open textarea:focus{border-color:var(--cover-3);outline:none}
+.ume{display:grid;grid-template-columns:4.2rem minmax(0,1fr);gap:.5rem .7rem;align-items:start;margin-top:.7rem}
+.ume b{font-family:var(--display);font-size:1.35rem;padding-top:.6rem;text-align:center}
+.ume textarea{margin:0;min-height:3.4rem}
+.ans{margin-top:.8rem;background:var(--ok-soft);border-radius:12px;border-left:8px solid var(--ok);padding:.7rem .9rem}
+.ans .h{font-size:.85rem;color:var(--ink-2);margin-bottom:.4rem}
+.el{display:grid;grid-template-columns:3.2rem minmax(0,1fr);gap:.7rem;align-items:center;width:100%;border:0;border-radius:10px;background:#fff;box-shadow:inset 0 0 0 2px var(--line);padding:.45rem .6rem;margin-bottom:.35rem;text-align:left;font-size:1rem}
+.el .bx{display:grid;place-items:center;height:2.4rem;border-radius:8px;background:var(--paper);box-shadow:inset 0 0 0 2px var(--line);font-weight:800;font-variant-numeric:tabular-nums;font-size:.95rem}
+.el.on{box-shadow:inset 0 0 0 3px var(--ok)}
+.el.on .bx{background:var(--ok);color:#fff;box-shadow:none}
+.foot{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:.7rem}
+.foot .btn{font-size:1.05rem;min-height:2.9rem}
+.foot .v{font-family:var(--display);font-size:1.4rem;font-variant-numeric:tabular-nums;margin-left:auto}
+.nav{display:flex;justify-content:space-between;gap:.7rem;margin-top:1.4rem}
+
+/* esquemes */
+.plates{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:.9rem}
+.pl{border:0;border-radius:12px;background:#fff;box-shadow:inset 0 0 0 2px var(--line);padding:.45rem .8rem;min-height:3.1rem;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left}
+.pl b{font-weight:700;font-size:1.05rem;line-height:1.1}
+.pl span{font-size:.78rem;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.pl.on{background:var(--cover);color:var(--cover-ink);box-shadow:inset 0 0 0 3px var(--foil)}
+.pl.on span{color:var(--cover-muted)}
+.pl.full:not(.on){box-shadow:inset 0 0 0 3px var(--ok)}
+.pl.full span{color:var(--ok)}.pl.on.full span{color:var(--foil)}
+.dia{display:grid;gap:1rem 1.4rem;position:relative}
+.dia.fases{grid-template-columns:repeat(6,minmax(0,1fr))}
+.dia.fases .card:nth-child(1){grid-column:1/3}.dia.fases .card:nth-child(2){grid-column:3/5}.dia.fases .card:nth-child(3){grid-column:5/7}
+.dia.fases .card:nth-child(4){grid-column:2/4;grid-row:2}.dia.fases .card:nth-child(5){grid-column:4/6;grid-row:2}
+.dia.coord{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto auto}
+.dia.coord .card:nth-child(1){grid-column:1;grid-row:1/3;align-self:center}
+.dia.coord .card:nth-child(2){grid-column:2;grid-row:1}
+.dia.coord .card:nth-child(3){grid-column:2;grid-row:2}
+.dia.coord .card:nth-child(4){grid-column:3;grid-row:1/3;align-self:center}
+.dia.coord .card:nth-child(5){grid-column:4;grid-row:1/3;align-self:center}
+.card{position:relative;border-radius:var(--r-m);background:#fff;padding:.5rem;box-shadow:inset 0 0 0 3px var(--cover),inset 0 0 0 6px #fff,0 10px 24px -14px rgb(0 0 0/.6);display:flex;flex-direction:column;gap:.45rem}
+.card .ph2{position:relative}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:8px}
+.card .L{position:absolute;left:.45rem;top:.45rem;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--cover);color:var(--foil);display:grid;place-items:center;font-family:var(--display);font-size:1.4rem;box-shadow:0 0 0 3px #fff}
+.card .cap{font-size:.95rem;line-height:1.3;color:var(--ink-2);min-height:2.6em}
+.card .slot{font-size:1.1rem}
+.cyc{grid-column:1/-1;grid-row:3;text-align:center;font-size:.9rem;color:var(--ink-2)}
+.cyc b{color:var(--ink)}
+
+/* resultat */
+.final{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:1.6rem;align-items:start}
+.medal{background:var(--cover);color:var(--cover-ink);border-radius:var(--r-l);padding:1.4rem;text-align:center;box-shadow:inset 0 0 0 4px var(--foil),inset 0 0 0 7px var(--cover)}
+.medal .big{font-family:var(--display);font-size:clamp(6rem,12vw,10rem);line-height:.9;color:var(--foil);font-variant-numeric:tabular-nums}
+.medal .big small{font-size:.3em;color:var(--cover-muted)}
+.medal .ql{font-family:var(--display);font-size:2.4rem;color:#fff;margin-top:.3rem}
+.medal p{color:var(--cover-muted);margin:.4rem 0 0}
+.ring{width:min(14rem,65%);margin:.8rem auto 0;display:block}
+.who{display:flex;gap:.6rem;align-items:center;margin-bottom:1rem}
+.who label{font-weight:700;white-space:nowrap}
+.who input{flex:1;min-height:3rem;border:2px solid var(--line);border-radius:12px;padding:.4rem .8rem;font-size:1.1rem;background:#fff}
+.brk{display:flex;flex-direction:column;gap:.45rem}
+.br{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) 6.2em;gap:.7rem;align-items:center}
+.br .nm{font-weight:700;overflow-wrap:anywhere}
+.br .tr{height:1.1rem;border-radius:9px;background:var(--line);overflow:hidden}
+.br .tr i{display:block;height:100%;background:var(--sys)}
+.br .tr i.hand{background:var(--foil-deep)}
+.br .v{text-align:right;font-family:var(--display);font-size:1.3rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+.legend{font-size:.85rem;color:var(--ink-2);margin-top:.5rem}
+.legend i{display:inline-block;width:.9rem;height:.9rem;border-radius:3px;vertical-align:-2px;margin:0 .3rem 0 .8rem}
+.warn{background:#fff1e8;border-radius:12px;border-left:8px solid var(--foil-deep);padding:.6rem .8rem;margin-top:1rem}
+.review{margin-top:1.2rem}
+.review h3{font-size:1.6rem;margin-bottom:.5rem}
+.review ul{margin:0;padding-left:1.1em;columns:2 18em;column-gap:2em}
+.review li{break-inside:avoid;margin-bottom:.3rem}
+.muted{color:var(--ink-2);font-size:.9rem}
+
+/* botó per tornar a mostrar la capçalera */
+.peek{position:fixed;top:max(.6rem,env(safe-area-inset-top,0px));right:max(1rem,env(safe-area-inset-right,0px));z-index:25;display:flex;align-items:center;gap:.6rem;border:0;border-radius:999px;padding:.35rem .5rem .35rem 1rem;background:var(--cover);color:var(--cover-ink);
+  box-shadow:inset 0 0 0 2px var(--foil),0 10px 22px -10px rgb(0 0 0/.8);font-family:var(--ui);font-weight:700;font-size:1.1rem;opacity:0;transform:translateY(-140%);pointer-events:none;transition:opacity .25s,transform .32s var(--ease)}
+.peek b{font-variant-numeric:tabular-nums;color:var(--foil)}
+.peek i{font-style:normal;display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--foil);color:var(--ink)}
+.peek svg{width:1.2rem;height:1.2rem;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round}
+.peek.on{opacity:1;transform:none;pointer-events:auto}
+
+@media(max-width:1100px){.dia.coord{grid-template-columns:repeat(2,minmax(0,1fr))}.dia.coord .card{grid-column:auto!important;grid-row:auto!important}
+  .dia.fases{grid-template-columns:repeat(2,minmax(0,1fr))}.dia.fases .card{grid-column:auto!important;grid-row:auto!important}.cyc{grid-row:auto}}
+@media(max-width:900px){.rel,.final{grid-template-columns:minmax(0,1fr)}.cols2{grid-template-columns:minmax(0,1fr)}.desc{position:static}.case{grid-template-columns:minmax(0,1fr)}.case img{width:100%;max-width:26rem}}
+@media(max-width:640px){header{position:static}.top{grid-template-columns:minmax(0,1fr)}.score{flex-wrap:wrap}.bank{position:static}.icon .lbl{display:none}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}.tab{flex:none}
+  .row,.row.narrow{grid-template-columns:2rem minmax(0,1fr)}.row .slot{grid-column:2}.sense{grid-template-columns:minmax(0,1fr)}
+  .vf .in{grid-template-columns:2rem minmax(0,1fr)}.vf .bb{grid-column:2}.exh{grid-template-columns:minmax(0,1fr)}.pts{text-align:left}.bar{margin-left:0}
+  .dia.coord,.dia.fases{grid-template-columns:minmax(0,1fr)}.br{grid-template-columns:minmax(0,1fr) 5.5em}.br .tr{grid-column:1/-1;grid-row:2}.ume{grid-template-columns:3rem minmax(0,1fr)}}
+@media print{header,.peek,.nav,.tools,.no-print{display:none!important}body{background:#fff}.sheet{box-shadow:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 8h9l5 8-5 8H2l5-8z" fill="#5d9c6c"/><path d="M14 8h9l5 8-5 8h-9l5-8z" fill="#F2B38F"/></svg>
+      <div><h1>Prova · Unitat 2 · La gestió dels desastres</h1><p>RA1 · 0053 Logística sanitària en emergències · TES 1M · Correcció a la pissarra</p></div>
+    </div>
+    <div class="score">
+      <div class="dose" aria-live="polite"><div class="n" id="tot">0<small>/10</small></div><div class="k"><b id="hits">0 encerts</b><span id="miss">0 errors</span><span id="hand">obertes: 0</span></div></div>
+      <button class="btn icon" id="easy" aria-pressed="false" title="Lletra de lectura fàcil"><svg viewBox="0 0 24 24"><path d="M4 19 9.5 5h1L16 19M6.3 14h7.4M18 9v10M18 9h2"/></svg><span class="lbl">Lletra fàcil</span></button>
+      <button class="btn icon fs" id="fs" aria-label="Pantalla completa" title="Pantalla completa (tecla F)"><svg class="on" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><svg class="off" viewBox="0 0 24 24"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg><span class="lbl fsl">Pantalla completa</span></button>
+      <button class="btn finish" id="fin">Acaba</button>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" id="tabs"></div>
+</div></header>
+<button class="peek" id="peek" aria-label="Mostra el menú"><span id="pk">Ex. 1 · <b>0/10</b></span><i><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></svg></i></button>
+<main class="wrap"><div class="sheet" id="main"></div></main>
+
+<script>
+{
+const L="abcdefghij";
+/* ---------- Contingut: prova de la unitat 2 (RA1), versió del 27/11/2026, amb la clau 1h corregida (Pla Alfa = F) ---------- */
+const EX=[
+ {id:1,name:"Vertader o fals",tab:"V o F",note:"Toca V o F a cada afirmació. Encert +0,1 · <b>error −0,1</b> · en blanc 0. L'apartat no baixa de 0.",
+  parts:[{kind:"vf",max:1,items:[
+   ["La fase d'**interdesastres** és el temps per a la **preparació**: s'hi apliquen mesures preventives que es concreten en un pla d'emergència.","V","És el temps de la preparació: mesures preventives concretades en un pla d'emergència."],
+   ["La fase de **reconstrucció** comença just quan s'inicia el succés i la seva prioritat són els **rescats**.","F","És l'última fase: deixar la zona com abans del succés. Els rescats són de la fase d'emergència."],
+   ["En el **model paramèdic** (angloamericà), un **metge regulador** valora cada trucada abans d'enviar el recurs.","F","El model paramèdic no té regulació sanitària; hi actuen paramèdics. La regulació mèdica és pròpia del model europeu."],
+   ["A Espanya, la prestació del servei **112** correspon a l'**Administració General de l'Estat**.","F","Correspon a les comunitats autònomes: cadascuna gestiona el seu centre 112."],
+   ["La coordinació entre les administracions del Sistema Nacional de Protecció Civil es fa mitjançant el **Consell Nacional de Protecció Civil**.","V","És l'òrgan de cooperació entre l'Estat, les comunitats autònomes, les ciutats autònomes i l'Administració local."],
+   ["Cada **municipi** ha de disposar d'un **Pla d'Emergència Municipal (PEM)**.","V","Àmbit municipal: Pla d'Emergència Municipal i agrupacions de voluntaris."],
+   ["La **Convenció de Ginebra** se centra en les **necessitats militars** i defineix els drets i deures en el desenvolupament de les hostilitats.","F","Això és la Convenció de la Haia. La de Ginebra protegeix les víctimes: ferits, presoners, nàufrags i civils."],
+   ["El **Pla Alfa** és el pla d'actuació del **SEM** davant d'un **incident amb múltiples víctimes**.","F","El Pla Alfa no és del SEM: és el pla de prevenció d'incendis forestals dels Agents Rurals, amb nivells de risc de 0 a 4."],
+   ["El projecte **Esfera** el va crear l'**ONU** l'any **1945** per regular el dret de guerra.","F","El van crear el 1997 diverses ONG i el Moviment de la Creu Roja i la Mitja Lluna Roja: qualitat i rendició de comptes de l'ajuda."],
+   ["A Espanya, les **ONGD** s'han d'inscriure al registre de l'**AECID**.","V","Hi ha més de 1.700 ONGD inscrites; l'AECID en coordina l'acció a l'exterior."]]}]},
+ {id:2,name:"Opció múltiple",tab:"Test",note:"Toca l'única resposta correcta de cada pregunta. Cada encert: +0,25 · no resta.",
+  parts:[{kind:"test",max:2,items:[
+   ["Quin òrgan jutja els **crims comesos durant els conflictes armats** (crims de guerra, crims contra la humanitat i genocidis)?",["El Tribunal Europeu de Drets Humans.","El Consell Nacional de Protecció Civil.","L'Organització Mundial de la Salut.","El Tribunal Penal Internacional."],3,"Tribunal Penal Internacional. El TEDH rep denúncies per violacions del Conveni Europeu de Drets Humans."],
+   ["Una organització reparteix l'ajuda **només a les persones d'un grup concret**, tot i que altres persones en tenen més necessitat. __Quin principi__ de l'acció humanitària **s'incompleix**?",["Imparcialitat.","Humanitat.","Independència operativa.","Competència."],0,"Imparcialitat: l'ajuda es dona segons l'estat i les necessitats de cada persona, sense discriminació."],
+   ["En el **model europeu**, la feina diària d'un **TES** en una ambulància també el prepara per als desastres. __Què vol dir?__",["Els desastres els atenen exclusivament equips especials que només s'activen en catàstrofes.","El TES que treballa cada dia ha d'estar preparat per fer front a situacions extraordinàries, amb els protocols i els equips que coneix i els de medicina de catàstrofes.","El TES només transfereix les demandes al servei que correspongui, sense cap valoració sanitària.","El TES només actua en emergències ordinàries i mai no participa en una catàstrofe."],1,"Model europeu: els mateixos equips que treballen cada dia han d'estar preparats per a situacions extraordinàries. L'opció 3 descriu el model angloamericà."],
+   ["Davant d'un succés perillós a Espanya, la **Creu Roja** s'ocupa habitualment de:",["Assumir la direcció operativa de les emergències d'interès nacional.","Coordinar el Mecanisme de Protecció Civil de la Unió Europea.","Instal·lar i gestionar àrees d'alberg provisional i distribuir aliments, abric i elements d'higiene.","Elaborar el pla d'emergències territorial de la comunitat autònoma."],2,"Albergs provisionals i distribució d'aliments, begudes, abric i higiene. La direcció operativa d'interès nacional és de la UME."],
+   ["Un desastre **supera els recursos** d'un país amb pocs mitjans. __Qui pot fer la crida internacional__ d'emergència perquè hi puguin entrar les organitzacions?",["Només la Creu Roja.","El país afectat o l'ONU en nom seu.","Qualsevol ONG que hi vulgui intervenir.","La Unitat Militar d'Emergències (UME)."],1,"La fa el país afectat o l'ONU en nom seu; després hi poden intervenir organitzacions G, OIG i ONG."],
+   ["Quina d'aquestes opcions **NO** és una de les **quatre necessitats bàsiques** que cobreix l'ajuda humanitària?",["Atenció sanitària.","Aigua potable.","Abric.","Reconstrucció d'edificis."],3,"Les quatre necessitats bàsiques són atenció sanitària, aigua potable, aliment i abric."],
+   ["Per què algunes organitzacions **critiquen** que s'anomeni «ajuda humanitària» la que fan les **unitats de cooperació civil-militar** dels exèrcits?",["Perquè els exèrcits no tenen mitjans de transport.","Perquè només poden actuar fora d'Europa.","Perquè difícilment poden complir tots els principis de l'acció humanitària.","Perquè no poden atendre ferits civils."],2,"Difícilment poden complir tots els principis, com la neutralitat i la independència."],
+   ["Quin organisme de la **Unió Europea** lliura l'ajuda humanitària a les víctimes i **gestiona el Mecanisme de Protecció Civil**?",["L'ECHO.","L'ACNUR.","L'AECID.","L'UNICEF."],0,"L'ECHO (DG de Protecció Civil i Ajuda Humanitària de la UE). El seu nucli operatiu és l'ERCC."]]}]},
+ {id:3,name:"Relaciona",tab:"Relaciona",note:"Toca una descripció (a–j) i després la casella de l'organització. Cada lletra es fa servir una vegada. Cada encert: +0,1.",
+  parts:[{kind:"rel",max:1,left:["AECID","OCHA","PMA","ACNUR","PNUD","UNICEF","OMS","FAO","MSF","ONU"],key:"cfadjhgibe",
+   right:["Programa de l'ONU amb dipòsits d'aliments i una xarxa logística capaç de respondre a qualsevol crisi en menys de 48 h.",
+    "Organització mèdica humanitària internacional, no governamental, que ajuda víctimes de catàstrofes i de conflictes armats sense discriminació.",
+    "Agència espanyola adscrita al Ministeri d'Afers Exteriors, amb unitats de cooperació a l'exterior i base logística a Torrejón de Ardoz.",
+    "Protegeix persones refugiades, retornades, apàtrides, desplaçades internes i sol·licitants d'asil.",
+    "Organització intergovernamental fundada el 1945, avui amb 193 estats membres compromesos amb la pau i la seguretat internacionals.",
+    "Reuneix, mobilitza i coordina la intervenció humanitària internacional de les Nacions Unides.",
+    "Coordina la resposta internacional a les emergències sanitàries.",
+    "Se centra en els infants amenaçats en països en desenvolupament i en països en conflicte.",
+    "S'encarrega de les activitats internacionals per eradicar la fam.",
+    "Fa operacions de mitigació, prevenció i protecció davant desastres naturals i fomenta el desenvolupament humà sostenible."]}]},
+ {id:4,name:"Ajuda i acció humanitària",tab:"Ajuda ✎",note:"Pregunta oberta. L'alumne escriu (o diu) la resposta; toca «Resposta» i marca cada element clau que hi surti (+0,1).",
+  parts:[{kind:"open",max:.5,items:[["__Explica la diferència__ entre **ajuda humanitària** i **acció humanitària**. Digues què és cadascuna i quina és més àmplia.",
+   ["L'**ajuda humanitària** és l'assistència que es presta a la població víctima d'un desastre.","Garanteix l'accés a **serveis bàsics**: atenció mèdica, alimentació, aigua o refugi.","L'**acció humanitària** és un concepte **més ampli** que inclou l'ajuda.","Conjunt d'activitats de **protecció i assistència** per **prevenir i alleujar el sofriment**.","Busca **garantir la subsistència** i **protegir la dignitat i els drets** de les víctimes."]]]}]},
+ {id:5,name:"La UME",tab:"UME ✎",note:"Pregunta oberta en quatre línies. Toca «Resposta» i marca cada element clau que hi surti (+0,1).",
+  parts:[{kind:"open",max:.5,lines:["UME","1)","2)","3)"],items:[["Què és la **Unitat Militar d'Emergències (UME)**? Respon: **1)** __qui__ en pot sol·licitar la col·laboració; **2)** quin __paper__ té en una emergència d'interès nacional; **3)** si __forma part__ del Sistema Nacional de Protecció Civil.",
+   ["Força **conjunta (militar)** que pot intervenir en qualsevol lloc del territori nacional.","Missió: contribuir a la seguretat i el benestar en casos de **risc greu, catàstrofe o calamitat** pública.","**1)** Recurs **mobilitzable**: les administracions (p. ex. la **protecció civil autonòmica**) en poden sol·licitar la col·laboració.","**2)** En una **emergència d'interès nacional** assumeix la **direcció operativa**.","**3)** **No forma part** del Sistema Nacional de Protecció Civil."]]]}]},
+ {id:6,name:"Completa els esquemes",tab:"Esquemes",note:"Tria un esquema. Toca un nom del banc i després la casella de la imatge. Cada casella correcta: +0,1.",
+  parts:[{kind:"scheme",max:1,plates:[
+   {id:"fa",name:"Esquema 1 · Fases del desastre",lay:"fases",bh:"Banc · fases del desastre (en sobra una)",bank:["Alerta","Emergència","Impacte","Interdesastres","Prealerta","Reconstrucció"],
+    items:[["A","fase-a","Simulacre a l'escola i actualització del pla d'emergència","Interdesastres"],["B","fase-b","Avís a la població i preactivació dels equips","Alerta"],["C","fase-c","El riu es desborda: s'apliquen les mesures de protecció","Impacte"],["E","fase-e","Es restableixen els serveis i les infraestructures","Reconstrucció"],["D","fase-d","Rescats i atenció sanitària de les persones afectades","Emergència"]],
+    foot:"Cicle del desastre: <b>A → B → C → D → E</b> i torna a començar."},
+   {id:"co",name:"Esquema 2 · Coordinació a Catalunya",lay:"coord",bh:"Banc de paraules · cada paraula es fa servir una vegada",bank:["112","CCA","CECAT","CECOS (SEM)","PMA"],
+    items:[["F","coord-f","Rep els avisos i els deriva als serveis competents","112"],["G","coord-g","Coordina la informació, els organismes i els recursos de protecció civil","CECAT"],["H","coord-h","Valora la demanda sanitària, prioritza i mobilitza els recursos sanitaris","CECOS (SEM)"],["I","coord-i","Coordina els grups d'actuació al terreny","CCA"],["J","coord-j","Triatge, assistència i preparació del trasllat dels ferits","PMA"]],
+    foot:"Flux: <b>F</b> → <b>G</b> i <b>H</b> → <b>I</b> → <b>J</b>"}]}]},
+ {id:7,name:"Gestió de desastres i plans",tab:"Gestió ✎",note:"Dues preguntes obertes. Toca «Resposta» i marca cada element clau que hi surti (+0,1).",
+  parts:[{kind:"open",max:1,items:[
+   ["**a)** __Defineix__ la **gestió de desastres** i __explica__ els **tres tipus de mesures** que s'han de planificar.",
+    ["Definició: **organització, planificació i aplicació** de mesures…","…de **preparació, resposta i recuperació** en cas de desastre (ONU).","**Preparació**: eliminar un risc detectat o mitigar-ne els possibles efectes.","**Resposta**: es posen en pràctica durant el succés i immediatament després.","**Recuperació**: s'apliquen després del succés."]],
+   ["**b)** Quins **tipus de plans d'emergència** formen part de la planificació local? __Qui__ està obligat a elaborar un **pla d'autoprotecció**? __Posa'n un exemple.__",
+    ["Plans **territorials**.","Plans **especials** (per a riscos concrets).","Plans d'**autoprotecció**.","Hi estan obligats els espais o **infraestructures amb activitats que poden originar situacions d'emergència**.","Exemple vàlid: escola, hospital, residència, indústria química, centre comercial, estadi…"]]]}]},
+ {id:8,name:"Ordena la seqüència · cas ERCC",tab:"ERCC",
+  case:"**Incendi forestal a l'Àtica (Grècia).** Com a l'activitat **Operació ERCC**, un incendi amb vent fort avança cap a unes urbanitzacions i **supera els recursos** del país. Grècia fa servir el **Mecanisme de Protecció Civil de la UE**, coordinat per l'**ERCC** (Centre de Coordinació de la Resposta a Emergències).",caseImg:"incendi",caseAlt:"Incendi forestal amb una gran columna de fum que avança cap a unes urbanitzacions",
+  note:"Els fets estan desordenats. Toca un número del banc i després la casella del fet: l'<b>1</b> és el primer i el <b>10</b>, l'últim. Cada número ben posat: +0,1.",
+  parts:[{kind:"num",max:1,bank:["1","2","3","4","5","6","7","8","9","10"],labels:"ABCDEFGHIJ",items:[
+   ["Grècia accepta l'oferta i rep els avions i els bombers dels altres països.","6"],
+   ["S'inicia l'incendi i actuen els recursos locals i nacionals de Grècia.","1"],
+   ["L'ERCC rep la sol·licitud i comprova que està ben justificada (tipus de desastre, afectació i necessitat).","3"],
+   ["El vent canvia i s'obre un nou front: Grècia demana un altre avió amfibi.","8"],
+   ["Els recursos nacionals no n'hi ha prou: Grècia demana l'activació del Mecanisme de Protecció Civil de la UE.","2"],
+   ["Es controla l'incendi i l'ERCC actualitza el tauler (dashboard) i valora el cost de la resposta.","10"],
+   ["L'ERCC difon la petició als altres estats participants.","4"],
+   ["Els equips europeus treballen sota la direcció de les autoritats gregues.","7"],
+   ["Diversos estats ofereixen avions amfibis i bombers forestals, i l'ERCC aparella l'oferta amb la necessitat.","5"],
+   ["Cap estat en té cap de disponible: l'ERCC cobreix la necessitat amb la reserva europea (rescEU).","9"]]}]},
+ {id:9,name:"Cas pràctic 1 · cas real",tab:"Cas real ✎",
+  case:"**Terratrèmol de Turquia i Síria (6 de febrer de 2023).** Un terratrèmol de magnitud 7,8 va afectar el sud-est de Turquia i el nord de Síria: més de 50.000 morts. Turquia va demanar l'activació del **Mecanisme de Protecció Civil de la UE** el mateix dia: 20 estats membres i tres països més van oferir 31 equips de cerca i rescat i 5 equips mèdics (més de 1.500 rescatadors). Espanya hi va enviar, a través del Mecanisme, l'equip **START de l'AECID** (hospital de campanya). El **PMA** i l'**OMS** van enviar aliments i material sanitari, i la **Federació Internacional de Societats de la Creu Roja i la Mitja Lluna Roja** va llançar una crida d'emergència.\nSíria, en guerra civil, no va demanar l'activació del Mecanisme fins al 8 de febrer. Al nord-oest del país, controlat per grups contraris al govern, l'ajuda de l'ONU només podia entrar per un únic pas fronterer autoritzat (Bab al-Hawa), amb les carreteres d'accés danyades, i el govern de Damasc exigia que tota l'ajuda passés per les seves mans.",
+  note:"Llegiu el cas en veu alta. a) es corregeix sol; b) és oberta: toca «Resposta» i marca els elements clau.",
+  parts:[{kind:"sense",label:"a)",q:"__Classifica__ cada actor de l'ajuda: **G** (organització governamental), **OIG** (intergovernamental) o **ONG** (no governamental). Cada encert: +0,1.",max:.5,opts:["G","OIG","ONG"],items:[
+     ["AECID (equip START)",0],["Unió Europea (Mecanisme de Protecció Civil)",1],["Programa Mundial d'Aliments (PMA)",1],["Organització Mundial de la Salut (OMS)",1],["Federació Internacional de la Creu Roja i la Mitja Lluna Roja",2]]},
+   {kind:"open",label:"b)",max:.5,items:[["__Per què__ l'ajuda internacional va arribar **en poques hores a Turquia** i amb **tantes dificultats al nord-oest de Síria**? __Justifica-ho__ amb el **marc legal de l'acció humanitària**.",
+    ["Turquia va fer la **petició / crida internacional** (activació del Mecanisme) el mateix dia; l'ERCC va canalitzar les ofertes.","El dret internacional **prioritza la sobirania de l'Estat** per sobre del dret de la població a rebre assistència.","L'ajuda només pot actuar quan l'Estat **la sol·licita**: Síria la va demanar més tard i el govern volia controlar-la.","Accés limitat a **un sol pas autoritzat** amb carreteres danyades: dificultat logística afegida.","Conseqüència: **risc per a la vida** de les persones afectades; la **labor diplomàtica** és bàsica."]]]}]},
+ {id:10,name:"Cas pràctic 2 · activació del pla",tab:"Cas fictici",
+  case:"**Riuada a Vilanoveta del Riu (cas fictici).** Fa dos anys, l'Ajuntament (3.200 habitants) va fer un **mapa de les zones inundables**. A la vora del riu hi ha una **petita indústria química**. Dilluns, el servei meteorològic anuncia **pluges molt intenses** per a l'endemà: encara no hi ha cap afectat, però Protecció Civil de la Generalitat **activa el pla especial** per a aquest risc i els equips es preparen.\nDimarts a les 15:10 el **riu es desborda**: carrers inundats, persones atrapades i la **residència** s'evacua al poliesportiu. El pla passa a una **fase més greu**. Els **Bombers** rescaten els veïns i el **SEM** atén 18 persones. Les setmanes següents es **restableixen la llum i l'aigua** i s'ofereix suport als afectats.",caseImg:"riuada",caseAlt:"Vista aèria d'un poble inundat per un riu desbordat, amb una nau industrial a la vora del riu i un poliesportiu en un lloc elevat",
+  note:"a) Toca el tipus de mesura. b) Toca una paraula del banc i després la casella (sobren dues paraules). Cada encert: +0,1.",
+  parts:[{kind:"sense",label:"a)",q:"Cada actuació és una mesura de **preparació**, de **resposta** o de **recuperació**?",max:.5,opts:["Preparació","Resposta","Recuperació"],items:[
+     ["Fer el mapa de zones inundables.",0],["Evacuar la residència al poliesportiu.",1],["Rescatar les persones atrapades.",1],["Restablir la llum i l'aigua.",2],["Donar suport als afectats setmanes després.",2]]},
+   {kind:"num",label:"b)",q:"Completa l'**activació del pla** amb el **banc de paraules**.",max:.5,bh:"Banc de paraules de l'apartat b) · sobren dues paraules",bank:["INUNCAT","PROCICAT","INFOCAT","PLASEQCAT","Prealerta","Alerta","Emergència"],labels:"12345",wide:true,items:[
+     ["**Pla especial** per a aquest risc.","INUNCAT"],["**Pla territorial** de Catalunya (marc per a tots els riscos).","PROCICAT"],["**Fase del pla** el dilluns (sense afectats).","Alerta"],["**Fase del pla** el dimarts (riu desbordat).","Emergència"],["Pla especial si hi hagués una **fuita química**.","PLASEQCAT"]]}]}
+];
+
+/* ---------- motor ---------- */
+const IMG=n=>"./img/"+n+".webp";
+const nItems=p=>p.kind==="scheme"?p.plates.reduce((s,q)=>s+q.items.length,0):p.kind==="rel"?p.left.length:p.kind==="open"?p.items.reduce((s,q)=>s+q[1].length,0):p.items.length;
+EX.forEach(e=>e.parts.forEach((p,pi)=>{p.pid=e.id+"."+pi;p.per=p.kind==="open"?.1:p.max/nItems(p)}));
+const PARTS=EX.flatMap(e=>e.parts);
+const isHand=p=>p.kind==="open";
+const KEY="lse-prova-u2-correccio-v1";
+let S={cur:0,a:{},sel:null,pl:{},show:{},name:""};
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s&&s.a){S.a=s.a;S.pl=s.pl||{};S.show=s.show||{};S.name=s.name||"";S.cur=Math.min(s.cur||0,EX.length)}}catch(e){}
+try{if(localStorage.getItem("lse-easy")==="1")document.documentElement.classList.add("easy")}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({a:S.a,cur:S.cur,pl:S.pl,show:S.show,name:S.name}))}catch(e){}};
+const A=pid=>(S.a[pid]=S.a[pid]||{});
+const r2=x=>Math.round(x*100)/100;
+const fmt=x=>r2(x).toLocaleString("ca-ES",{minimumFractionDigits:0,maximumFractionDigits:2});
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const md=t=>esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/__(.+?)__/g,"<u>$1</u>");
+const plain=t=>String(t).replace(/\*\*|__/g,"");
+const plate=p=>p.plates[Math.min(S.pl[p.pid]||0,p.plates.length-1)];
+
+function tally(p){
+  const a=A(p.pid);let c=0,w=0,n=0;const wrong=[];
+  const chk=(have,want,label,show)=>{n++;if(have==null||have==="")return;if(have===want)c++;else{w++;wrong.push(label+" → "+show)}};
+  if(p.kind==="vf")p.items.forEach((q,i)=>chk(a[i],q[1],L[i]+") "+plain(q[0]),q[1]==="V"?"Vertader":"Fals"));
+  if(p.kind==="test")p.items.forEach((q,i)=>chk(a[i],q[2],"2."+(i+1)+" "+plain(q[0]),(q[2]+1)+". "+q[1][q[2]]));
+  if(p.kind==="rel")p.left.forEach((q,i)=>chk(a[i],p.key[i],q,p.key[i]+") "+p.right[L.indexOf(p.key[i])]));
+  if(p.kind==="scheme")p.plates.forEach(pl=>pl.items.forEach(it=>chk(a[pl.id+":"+it[0]],it[3],"Esquema "+it[0]+" ("+it[2]+")",it[3])));
+  if(p.kind==="num")p.items.forEach((q,i)=>chk(a[i],q[1],(p.labels[i])+". "+plain(q[0]),q[1]));
+  if(p.kind==="sense")p.items.forEach((q,i)=>chk(a[i],q[1],plain(q[0]),p.opts[q[1]]));
+  return {c,w,n,wrong};
+}
+function ticks(p){const a=A(p.pid);return Object.keys(a).filter(k=>k[0]==="k"&&a[k]).length}
+function marked(p){const a=A(p.pid);return p.items.every((q,i)=>a["m"+i])}
+function score(p){
+  if(p.kind==="open")return r2(Math.min(p.max,ticks(p)*.1));
+  const t=tally(p);return p.kind==="vf"?r2(Math.max(0,(t.c-t.w)*p.per)):r2(t.c*p.per)}
+const exMax=e=>r2(e.parts.reduce((s,p)=>s+p.max,0));
+const exScore=e=>r2(e.parts.reduce((s,p)=>s+score(p),0));
+function sums(){let tot=0,c=0,w=0,hand=0;PARTS.forEach(p=>{tot+=score(p);if(isHand(p))hand+=score(p);else{const t=tally(p);c+=t.c;w+=t.w}});return {tot:r2(tot),c,w,hand:r2(hand)}}
+function totals(){
+  const s=sums();
+  document.getElementById("tot").innerHTML=fmt(s.tot)+"<small>/10</small>";
+  document.getElementById("hits").textContent=s.c+(s.c===1?" encert":" encerts");
+  document.getElementById("miss").textContent=s.w+(s.w===1?" error":" errors");
+  document.getElementById("hand").textContent="obertes: "+fmt(s.hand)+" p";
+  EX.forEach(e=>{const sc=exScore(e),mx=exMax(e);const t=document.getElementById("tb"+e.id);
+    if(t){t.querySelector("span").textContent=fmt(sc)+" / "+fmt(mx);t.classList.toggle("full",sc>=mx-1e-6)}
+    const p=document.getElementById("pt"+e.id);if(p)p.innerHTML=fmt(sc)+" <small>/ "+fmt(mx)+"</small>";
+    const b=document.getElementById("bar"+e.id);if(b)b.style.width=Math.min(100,sc/mx*100)+"%";
+    e.parts.forEach(p=>{const v=document.getElementById("pv"+p.pid.replace(".","_"));if(v)v.textContent=fmt(score(p))+" / "+fmt(p.max)})});
+  const pk=document.getElementById("pk");if(pk)pk.innerHTML=(S.cur<EX.length?"Ex. "+EX[S.cur].id:"Nota")+" · <b>"+fmt(s.tot)+"/10</b>";
+  save();
+}
+function tabs(){
+  document.getElementById("tabs").innerHTML=EX.map((e,i)=>`<button class="tab ${e.parts.some(isHand)?"hand":""}" role="tab" id="tb${e.id}" aria-selected="${i===S.cur}" data-go="${i}"><b>${e.id}. ${esc(e.tab)}</b><span></span></button>`).join("")+
+    `<button class="tab" role="tab" aria-selected="${S.cur===EX.length}" data-go="${EX.length}"><b>Nota final</b><span>resultat</span></button>`;
+}
+function head(e){
+  const auto=e.parts.some(p=>!isHand(p));
+  return `<div class="exh"><div><h2><span class="tag">${e.id}</span>${esc(e.name)}</h2><p>${e.note}</p>
+    <div class="tools">${auto?`<button class="btn ghost" data-sol="${e.id}">Mostra la solució</button>`:""}<button class="btn ghost" data-clr="${e.id}">Esborra l'exercici</button></div></div>
+    <div><div class="pts" id="pt${e.id}"></div><div class="bar"><i id="bar${e.id}"></i></div></div></div>`;
+}
+function bank(list,used,h,num){return `<div class="bank"><div class="h">${h||"Banc · toca'n un i després la casella"}</div><div class="chips">${list.map(t=>`<button class="chip ${num?"num":""} ${used.includes(t)?"used":""} ${S.sel===t?"sel":""}" data-chip="${esc(t)}" aria-pressed="${S.sel===t}">${esc(t)}</button>`).join("")}</div></div>`}
+function slot(pid,i,v,k,lab){const cl=v?(v===k?"ok":"ko"):(S.sel?"armed":"");return `<button class="slot ${v?"fill":""} ${cl}" data-p="${pid}" data-slot="${esc(i)}" aria-label="Casella ${esc(lab||i)}">${v?esc(v):"·"}</button>`}
+function partHead(p){return p.label?`<div class="ph"><h3>${p.label} ${p.q?md(p.q):""}</h3><span class="v" id="pv${p.pid.replace(".","_")}"></span></div>`:""}
+function body(p){
+  const a=A(p.pid),pid=p.pid,sol=S.show["sol"+pid];
+  if(p.kind==="vf")return `<div class="cols2">${p.items.map((q,i)=>`<div class="vf"><div class="in"><span class="lt">${L[i]})</span><span>${md(q[0])}</span><span class="bb">${["V","F"].map(v=>{
+    const cl=a[i]===v?(v===q[1]?"ok":"ko"):"";return `<button class="${cl}" data-p="${pid}" data-vf="${i},${v}" aria-label="${v} per a ${L[i]}">${v}</button>`}).join("")}</span></div>${sol||(a[i]&&a[i]!==q[1])?`<div class="why">${esc(q[2])}</div>`:""}</div>`).join("")}</div>`;
+  if(p.kind==="test")return p.items.map((q,i)=>`<div class="q"><div class="t">2.${i+1}. ${md(q[0])}</div><div class="opts ${q[1].every(o=>o.length<40)?"short":""}">${q[1].map((o,j)=>{
+    const pick=a[i]===j,cl=a[i]==null?"":pick?(j===q[2]?"ok":"ko"):(j===q[2]?"hint":"");
+    return `<button class="opt ${cl}" data-p="${pid}" data-t="${i},${j}"><b>${j+1}</b><span>${esc(o)}</span></button>`}).join("")}</div>${sol||(a[i]!=null&&a[i]!==q[2])?`<div class="why">${esc(q[3])}</div>`:""}</div>`).join("");
+  if(p.kind==="rel"){const used=Object.values(a);
+    return `<div class="rel"><div>${p.left.map((o,i)=>`<div class="prow"><b>${i+1}. ${esc(o)}</b>${slot(pid,i,a[i],p.key[i],o)}</div>`).join("")}</div>
+      <div class="desc">${p.right.map((d,j)=>{const k=L[j];return `<button class="dchip ${used.includes(k)?"used":""} ${S.sel===k?"sel":""}" data-chip="${k}"><b>${k}</b><span>${esc(d)}</span></button>`}).join("")}</div></div>`}
+  if(p.kind==="scheme"){const pl=plate(p);const used=Object.keys(a).filter(k=>k.startsWith(pl.id+":")).map(k=>a[k]);
+    const sub=`<div class="plates no-print">${p.plates.map((q,i)=>{const done=q.items.filter(it=>a[q.id+":"+it[0]]===it[3]).length;
+      return `<button class="pl ${q===pl?"on":""} ${done===q.items.length?"full":""}" data-p="${pid}" data-pl="${i}"><b>${esc(q.name)}</b><span>${done} / ${q.items.length}</span></button>`}).join("")}</div>`;
+    return sub+bank(pl.bank,used,pl.bh)+`<div class="dia ${pl.lay}">${pl.items.map(it=>`<div class="card"><div class="ph2"><img src="${IMG(it[1])}" alt="${esc(it[2])}" loading="lazy"><span class="L">${it[0]}</span></div><div class="cap">${esc(it[2])}</div>${slot(pid,pl.id+":"+it[0],a[pl.id+":"+it[0]],it[3],"casella "+it[0])}</div>`).join("")}${pl.foot?`<p class="cyc">${pl.foot}</p>`:""}</div>`}
+  if(p.kind==="num"){const used=Object.values(a);
+    return bank(p.bank,used,p.bh||"Banc de números · toca'n un i després la casella del fet",!p.wide)+p.items.map((q,i)=>`<div class="row ${p.wide?"":"narrow"}"><span class="lt">${p.labels[i]}</span><span>${md(q[0])}</span>${slot(pid,i,a[i],q[1],p.labels[i])}</div>`).join("")}
+  if(p.kind==="sense")return p.items.map((q,i)=>`<div class="sense"><b>${i+1}. ${md(q[0])}</b><span class="bb">${p.opts.map((o,j)=>{
+    const cl=a[i]===j?(j===q[1]?"ok":"ko"):"";return `<button class="${cl}" data-p="${pid}" data-se="${i},${j}">${esc(o)}</button>`}).join("")}</span></div>`).join("");
+  if(p.kind==="open")return p.items.map((q,i)=>{const sh=S.show[pid+":"+i];const got=q[1].filter((x,j)=>a["k"+i+"_"+j]).length;
+    const write=p.lines?`<div class="ume">${p.lines.map((ln,j)=>`<b>${esc(ln)}</b><textarea data-p="${pid}" data-tx="${i}_${j}" aria-label="Resposta ${esc(ln)}" rows="2">${esc(a["t"+i+"_"+j]||"")}</textarea>`).join("")}</div>`
+      :`<textarea data-p="${pid}" data-tx="${i}" aria-label="Resposta de l'alumne" placeholder="L'alumne pot escriure aquí la resposta (opcional)">${esc(a["t"+i]||"")}</textarea>`;
+    return `<div class="open"><div class="t">${md(q[0])}</div>${write}
+      ${sh?`<div class="ans"><div class="h">Elements clau · toca els que hi surten (+0,1 cadascun)</div>${q[1].map((x,j)=>{const on=!!a["k"+i+"_"+j];return `<button class="el ${on?"on":""}" data-p="${pid}" data-el="${i},${j}" aria-pressed="${on}"><span class="bx">${on?"✓ 0,1":"0,1"}</span><span>${md(x)}</span></button>`}).join("")}</div>`:""}
+      <div class="foot"><button class="btn ${sh?"ghost":"ink"}" data-p="${pid}" data-ans="${i}">${sh?"Amaga la resposta":"Resposta"}</button><span class="v">${fmt(got*.1)} / ${fmt(q[1].length*.1)}</span></div></div>`}).join("");
+}
+function exBody(e){
+  const c=e.case?`<div class="case"><div>${e.case.split("\n").map(x=>`<p>${md(x)}</p>`).join("")}</div>${e.caseImg?`<img src="${IMG(e.caseImg)}" alt="${esc(e.caseAlt||"")}">`:""}</div>`:"";
+  return c+e.parts.map(p=>`<div class="part">${partHead(p)}${body(p)}</div>`).join("");
+}
+function qual(n){return n<5?"Insuficient":n<6?"Suficient":n<7?"Bé":n<9?"Notable":"Excel·lent"}
+function final(){
+  const s=sums();const pend=[];const rev=[];const open=[];
+  EX.forEach(e=>e.parts.forEach(p=>{
+    if(isHand(p)){p.items.forEach((q,i)=>{if(!p.items.length)return;const got=q[1].filter((x,j)=>A(p.pid)["k"+i+"_"+j]).length;if(!S.show[p.pid+":"+i])open.push(e.id+(p.label?" "+p.label:p.items.length>1?" "+"ab"[i]+")":""))})}
+    else{const t=tally(p);t.wrong.forEach(w=>rev.push({e:e.id,w}));const un=t.n-t.c-t.w;if(un)pend.push(e.id+(p.label?" "+p.label:"")+" ("+un+" sense respondre)")}}));
+  const pct=s.tot/10,R=54,C=2*Math.PI*R;
+  return `<div class="exh"><div><h2><span class="tag">★</span>Nota final</h2><p>Prova de la unitat 2 · La gestió dels desastres. Les preguntes obertes (✎) les puntua el professorat amb els elements clau.</p>
+    <div class="tools"><button class="btn ghost" data-print="1">Imprimeix o desa en PDF</button><button class="btn" data-reset="1">Nou alumne</button></div></div></div>
+    <div class="who"><label for="nom">Alumne/a</label><input id="nom" autocomplete="off" placeholder="Nom i cognoms" value="${esc(S.name)}"></div>
+    <div class="final">
+      <div class="medal"><div class="big">${fmt(s.tot)}<small>/10</small></div><div class="ql">${qual(s.tot)}</div>
+        <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="${R}" fill="none" stroke="#3F4F8F" stroke-width="12"/><circle cx="60" cy="60" r="${R}" fill="none" stroke="#F2B38F" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(C*pct).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 60 60)"/><text x="60" y="67" text-anchor="middle" font-family="DM Serif Display, serif" font-size="24" fill="#F4F5FA">${Math.round(pct*100)} %</text></svg>
+        <p>${s.c} encerts · ${s.w} errors · obertes ${fmt(s.hand)} p</p></div>
+      <div><div class="brk">${EX.map(e=>{const sc=exScore(e),mx=exMax(e);const h=e.parts.every(isHand);return `<div class="br"><span class="nm">${e.id}. ${esc(e.name)}</span><span class="tr"><i class="${h?"hand":""}" style="width:${Math.min(100,sc/mx*100)}%"></i></span><span class="v">${fmt(sc)} / ${fmt(mx)}</span></div>`}).join("")}</div>
+        <p class="legend"><i style="background:var(--sys)"></i>es corregeix sol<i style="background:var(--foil-deep)"></i>pregunta oberta (professorat)</p>
+        ${pend.length?`<div class="warn"><b>Sense respondre:</b> ${pend.map(esc).join(" · ")}</div>`:""}
+        ${open.length?`<div class="warn"><b>Obertes sense revisar:</b> ${open.map(esc).join(" · ")}</div>`:""}
+      </div>
+    </div>
+    ${rev.length?`<div class="review"><h3>Per repassar</h3><ul>${rev.map(r=>`<li><b>Ex. ${r.e}</b> · ${esc(r.w)}</li>`).join("")}</ul></div>`:`<p class="review muted">Cap error a les preguntes que es corregeixen soles.</p>`}`;
+}
+function nav(){return `<div class="nav no-print"><button class="btn ghost" data-go="${Math.max(0,S.cur-1)}" ${S.cur===0?"disabled":""}>← Anterior</button>${S.cur<EX.length?`<button class="btn ink" data-go="${S.cur+1}">${S.cur===EX.length-1?"Veure la nota final":"Següent"} →</button>`:""}</div>`}
+function render(){
+  tabs();const m=document.getElementById("main");const e=EX[S.cur];
+  m.innerHTML=(S.cur>=EX.length?final():head(e)+exBody(e))+nav();
+  totals();setHH();
+}
+
+/* capçalera que s'amaga en baixar i torna en pujar (o amb el botó) */
+const hdr=document.querySelector("header");let lastY=window.scrollY;
+function setHH(){document.documentElement.style.setProperty("--hh",(hdr.classList.contains("hid")?8:hdr.offsetHeight+8)+"px")}
+function hideHeader(v){if(hdr.classList.contains("hid")===v)return;hdr.classList.toggle("hid",v);document.getElementById("peek").classList.toggle("on",v);setHH()}
+window.addEventListener("scroll",()=>{const y=window.scrollY,dy=y-lastY;
+  if(getComputedStyle(hdr).position!=="sticky"){lastY=y;return}
+  if(y<120)hideHeader(false);else if(dy>6)hideHeader(true);else if(dy<-14)hideHeader(false);
+  if(Math.abs(dy)>6||y<120)lastY=y},{passive:true});
+
+function partOf(pid){return PARTS.find(p=>p.pid===pid)}
+function solve(e){e.parts.forEach(p=>{
+  if(isHand(p)){p.items.forEach((q,i)=>S.show[p.pid+":"+i]=true);return}
+  S.show["sol"+p.pid]=true;
+  if(p.kind==="scheme"){const pl=plate(p);const a=A(p.pid);pl.items.forEach(it=>a[pl.id+":"+it[0]]=it[3]);return}
+  const a=S.a[p.pid]={};
+  if(p.kind==="vf")p.items.forEach((q,i)=>a[i]=q[1]);
+  if(p.kind==="test")p.items.forEach((q,i)=>a[i]=q[2]);
+  if(p.kind==="rel")p.left.forEach((q,i)=>a[i]=p.key[i]);
+  if(p.kind==="num")p.items.forEach((q,i)=>a[i]=q[1]);
+  if(p.kind==="sense")p.items.forEach((q,i)=>a[i]=q[1]);
+})}
+function clear(e){e.parts.forEach(p=>{
+  delete S.show["sol"+p.pid];
+  if(p.kind==="scheme"){const pl=plate(p);const a=A(p.pid);Object.keys(a).forEach(k=>{if(k.startsWith(pl.id+":"))delete a[k]});return}
+  if(isHand(p))p.items.forEach((q,i)=>delete S.show[p.pid+":"+i]);
+  S.a[p.pid]={};
+})}
+let armedReset=false;
+document.addEventListener("click",ev=>{
+  const b=ev.target.closest("button");if(!b||b.disabled)return;const d=b.dataset;const e=EX[S.cur];
+  if(b.id==="peek"){hideHeader(false);return}
+  if(b.id==="easy"){const on=document.documentElement.classList.toggle("easy");b.setAttribute("aria-pressed",on);try{localStorage.setItem("lse-easy",on?"1":"0")}catch(x){}setTimeout(setHH,100);return}
+  if(b.id==="fin"){S.cur=EX.length;S.sel=null;render();window.scrollTo({top:0});return}
+  if(b.id==="fs"){toggleFS();return}
+  if(d.go!=null){S.cur=+d.go;S.sel=null;render();window.scrollTo({top:0});hideHeader(false);return}
+  if(d.print){window.print();return}
+  if(d.reset){if(!armedReset){armedReset=true;b.textContent="Segur? Toca de nou";setTimeout(()=>{armedReset=false;if(b.isConnected)b.textContent="Nou alumne"},3000);return}
+    armedReset=false;S={cur:0,a:{},sel:null,pl:{},show:{},name:""};render();window.scrollTo({top:0});return}
+  if(!e)return;
+  const p=d.p?partOf(d.p):null;
+  if(d.t&&p){const[i,j]=d.t.split(",").map(Number);const a=A(p.pid);a[i]=a[i]===j?null:j}
+  else if(d.vf&&p){const[i,v]=d.vf.split(",");const a=A(p.pid);a[i]=a[i]===v?null:v}
+  else if(d.se&&p){const[i,j]=d.se.split(",").map(Number);const a=A(p.pid);a[i]=a[i]===j?null:j}
+  else if(d.pl!=null&&p){S.pl[p.pid]=+d.pl;S.sel=null}
+  else if(d.chip!=null){S.sel=S.sel===d.chip?null:d.chip}
+  else if(d.slot!=null&&p){const a=A(p.pid),i=d.slot;const pre=p.kind==="scheme"?i.split(":")[0]+":":null;
+    if(S.sel){for(const k in a)if(a[k]===S.sel&&(!pre||k.startsWith(pre)))delete a[k];a[i]=S.sel;S.sel=null}else if(a[i]!=null)delete a[i]}
+  else if(d.ans!=null&&p){const k=p.pid+":"+d.ans;S.show[k]=!S.show[k]}
+  else if(d.el&&p){const[i,j]=d.el.split(",");const a=A(p.pid);const k="k"+i+"_"+j;a[k]=!a[k]}
+  else if(d.sol){solve(e)}
+  else if(d.clr){clear(e);S.sel=null}
+  else return;
+  const y=window.scrollY;render();window.scrollTo({top:y});
+});
+document.addEventListener("input",ev=>{const t=ev.target;
+  if(t.id==="nom"){S.name=t.value;save();return}
+  if(t.dataset&&t.dataset.tx!=null){const a=A(t.dataset.p);a["t"+t.dataset.tx]=t.value;save()}});
+window.addEventListener("resize",setHH);
+const fsEl=()=>document.fullscreenElement||document.webkitFullscreenElement;
+const fsOK=document.fullscreenEnabled||document.webkitFullscreenEnabled;
+function toggleFS(){try{
+  if(fsEl())(document.exitFullscreen||document.webkitExitFullscreen).call(document);
+  else{const r=document.documentElement;const pr=(r.requestFullscreen||r.webkitRequestFullscreen).call(r);if(pr&&pr.catch)pr.catch(()=>{})}}catch(x){}}
+function fsSync(){const on=!!fsEl();document.documentElement.classList.toggle("is-fs",on);
+  const b=document.getElementById("fs");b.querySelector(".fsl").textContent=on?"Surt":"Pantalla completa";b.setAttribute("aria-label",on?"Surt de la pantalla completa":"Pantalla completa");
+  setTimeout(setHH,150)}
+document.addEventListener("fullscreenchange",fsSync);document.addEventListener("webkitfullscreenchange",fsSync);
+if(!fsOK)document.getElementById("fs").hidden=true;
+document.getElementById("easy").setAttribute("aria-pressed",document.documentElement.classList.contains("easy"));
+document.addEventListener("keydown",ev=>{if((ev.key==="f"||ev.key==="F")&&!ev.ctrlKey&&!ev.metaKey&&!ev.altKey&&!/INPUT|TEXTAREA/.test(ev.target.tagName))toggleFS()});
+render();
+}
+</script>
+</body>
+</html>
